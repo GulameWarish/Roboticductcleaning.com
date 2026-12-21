@@ -1,0 +1,6 @@
+# Security: Protect JSON data & config files from direct browser access
+<FilesMatch "(?i)\.(json|lock|log)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+Options -Indexes

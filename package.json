@@ -1,0 +1,30 @@
+{
+  "name": "robotic-duct-cleaning-platform",
+  "version": "1.0.0",
+  "description": "Premium Industrial Robotic HVAC & Commercial Kitchen Exhaust Duct Cleaning Platform",
+  "private": true,
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node --watch server/server.js",
+    "client": "npm --prefix client run dev",
+    "dev": "node server/server.js",
+    "build:client": "npm --prefix client run build",
+    "build": "npm --prefix client run build",
+    "seed": "node server/scripts/seed.js",
+    "test": "node server/tests/run_tests.js"
+  },
+  "keywords": [
+    "robotic-duct-cleaning",
+    "hvac-cleaning",
+    "kitchen-exhaust-cleaning",
+    "grease-duct-cleaning",
+    "industrial-cleaning",
+    "ahu-cleaning",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "Robotic Duct Cleaning Engineering Team",
+  "license": "ISC"
+}

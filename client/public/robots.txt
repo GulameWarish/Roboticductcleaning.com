@@ -1,0 +1,6 @@
+# robots.txt for Robotic Duct Cleaning India
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.roboticductcleaning.com/sitemap.xml
