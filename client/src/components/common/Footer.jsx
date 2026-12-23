@@ -74,7 +74,7 @@ const Footer = () => {
             </h3>
             <p className="text-slate-600 leading-relaxed">
               {settings.delhiOffice?.address ||
-                '14A, Uttam Vihar, Block F, Mahavir Enclave Part 3, Bindapur, New Delhi - 110059, India.'}
+                'First Floor Back Side, Plot No 468, Street Number 44, Mahavir Enclave Part 2, Mahavir Enclave Part 3, Mahavir Enclave, Delhi, 110059'}
             </p>
             <div className="pt-1">
               <span className="text-slate-500">Phone - </span>

@@ -383,7 +383,7 @@ const ContactPage = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Lucknow HQ */}
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3">
               <span className="text-xs font-bold text-rose-600 uppercase tracking-wider block">
@@ -394,29 +394,49 @@ const ContactPage = () => {
                 {settings.registeredOffice?.address ||
                   '92, 200, 5, Gautam Buddha Marg, Nazirabad, Naka Hindola, Lucknow, Uttar Pradesh 226001'}
               </p>
-              <div className="pt-2 text-xs text-slate-500">
-                Phone: <strong className="text-slate-900">+91 88969 21318</strong>
+              <div className="pt-2 text-xs text-slate-500 flex items-center justify-between gap-2">
+                <span>
+                  Phone: <strong className="text-slate-900">+91 88969 21318</strong>
+                </span>
+                <a
+                  href="https://maps.app.goo.gl/XQYs2oCVHHggyMHx8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-rose-600 hover:text-rose-700 font-bold underline"
+                >
+                  Google Maps
+                </a>
               </div>
             </div>
 
             {/* Delhi Office */}
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3">
-              <span className="text-xs font-bold text-rose-600 uppercase tracking-wider block">
+              <span className="text-xs font-bold text-blue-600 uppercase tracking-wider block">
                 North Region HQ
               </span>
               <h3 className="text-lg font-heading font-bold text-slate-900">Delhi Regional Office</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 {settings.delhiOffice?.address ||
-                  '14A, Uttam Vihar, Block F, Mahavir Enclave Part 3, Bindapur, New Delhi - 110059, India'}
+                  'First Floor Back Side, Plot No 468, Street Number 44, Mahavir Enclave Part 2, Mahavir Enclave Part 3, Mahavir Enclave, Delhi, 110059'}
               </p>
-              <div className="pt-2 text-xs text-slate-500">
-                Phone: <strong className="text-slate-900">+91 88969 21318</strong>
+              <div className="pt-2 text-xs text-slate-500 flex items-center justify-between gap-2">
+                <span>
+                  Phone: <strong className="text-slate-900">+91 88969 21318</strong>
+                </span>
+                <a
+                  href="https://maps.app.goo.gl/zvrFvdejoQck8SRy6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 hover:text-blue-700 font-bold underline"
+                >
+                  Google Maps
+                </a>
               </div>
             </div>
 
             {/* Kerala State Hub (Keralam Aircon Private Limited) */}
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3">
-              <span className="text-xs font-bold text-rose-600 uppercase tracking-wider block">
+              <span className="text-xs font-bold text-blue-600 uppercase tracking-wider block">
                 South State Hub
               </span>
               <h3 className="text-lg font-heading font-bold text-slate-900">Keralam Aircon Private Limited</h3>
@@ -424,23 +444,18 @@ const ContactPage = () => {
                 {settings.keralaOffice?.address ||
                   '16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102'}
               </p>
-              <div className="pt-2 text-xs text-slate-500">
-                Phone: <strong className="text-slate-900">+91 88969 21318</strong>
-              </div>
-            </div>
-
-            {/* Aluva Branch (Kochi) */}
-            <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3">
-              <span className="text-xs font-bold text-rose-600 uppercase tracking-wider block">
-                South Coastal Hub
-              </span>
-              <h3 className="text-lg font-heading font-bold text-slate-900">Aluva Branch (Kochi)</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                {settings.aluvaOffice?.address ||
-                  '16/557A, Konathedath Road, Kunnumpuram, Desom, Aluva, Kochi, Kerala - 683102'}
-              </p>
-              <div className="pt-2 text-xs text-slate-500">
-                Phone: <strong className="text-slate-900">+91 88969 21318</strong>
+              <div className="pt-2 text-xs text-slate-500 flex items-center justify-between gap-2">
+                <span>
+                  Phone: <strong className="text-slate-900">+91 88969 21318</strong>
+                </span>
+                <a
+                  href="https://maps.app.goo.gl/DWyJxri8V8JnpqzM8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 hover:text-blue-700 font-bold underline"
+                >
+                  Google Maps
+                </a>
               </div>
             </div>
           </div>

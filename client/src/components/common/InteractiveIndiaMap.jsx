@@ -11,6 +11,7 @@ const locations = [
     left: '44.5%',
     address: '92, 200, 5, Gautam Buddha Marg, Nazirabad, Naka Hindola, Lucknow, Uttar Pradesh 226001',
     phone: '+91 88969 21318',
+    mapUrl: 'https://maps.app.goo.gl/XQYs2oCVHHggyMHx8',
     badge: 'Head Office (HQ)',
   },
   {
@@ -20,8 +21,9 @@ const locations = [
     pinType: 'office', // Blue: Normal / Branch Office
     top: '31.0%',
     left: '36.5%',
-    address: '14A, Uttam Vihar, Block F, Mahavir Enclave Part 3, New Delhi - 110059',
+    address: 'First Floor Back Side, Plot No 468, Street Number 44, Mahavir Enclave Part 2, Mahavir Enclave Part 3, Mahavir Enclave, Delhi, 110059',
     phone: '+91 88969 21318',
+    mapUrl: 'https://maps.app.goo.gl/zvrFvdejoQck8SRy6',
     badge: 'Regional Office',
   },
   {
@@ -31,8 +33,9 @@ const locations = [
     pinType: 'office', // Blue: Normal / Branch Office
     top: '87.0%',
     left: '31.5%',
-    address: 'Keralam Aircon Private Limited, 16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102',
+    address: '16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102',
     phone: '+91 88969 21318',
+    mapUrl: 'https://maps.app.goo.gl/DWyJxri8V8JnpqzM8',
     badge: 'Kerala Branch Office',
   },
   {
@@ -190,12 +193,12 @@ const InteractiveIndiaMap = () => {
     }, 180);
   };
 
+  const getGoogleMapsHref = (loc) =>
+    loc.mapUrl ||
+    `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${loc.address}, ${loc.state}, India`)}`;
+
   const openGoogleMaps = (loc) => {
-    window.open(
-      `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${loc.address}, ${loc.state}, India`)}`,
-      '_blank',
-      'noopener,noreferrer'
-    );
+    window.open(getGoogleMapsHref(loc), '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -314,9 +317,7 @@ const InteractiveIndiaMap = () => {
                 <CheckCircle className="w-3 h-3" /> 24/7 Mobile Fleet
               </span>
               <a
-                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                  `${displayedLoc.address}, ${displayedLoc.state}, India`
-                )}`}
+                href={getGoogleMapsHref(displayedLoc)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 bg-rose-600 hover:bg-rose-500 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm"
@@ -328,32 +329,6 @@ const InteractiveIndiaMap = () => {
             </div>
           </div>
         )}
-      </div>
-
-      {/* Interactive Location Hover/Click Pills */}
-      <div className="w-full max-w-lg mt-4 flex flex-wrap gap-1.5 justify-center">
-        {locations.slice(0, 9).map((loc) => {
-          const isHighlighted = displayedLoc?.id === loc.id;
-          const colors = getPinColors(loc.pinType);
-          return (
-            <button
-              key={loc.id}
-              type="button"
-              onMouseEnter={() => handleEnter(loc)}
-              onMouseLeave={handleLeave}
-              onClick={() => openGoogleMaps(loc)}
-              title={`Click to open ${loc.name} on Google Maps`}
-              className={`text-[11px] font-semibold px-2.5 py-1 rounded-full border transition flex items-center gap-1.5 cursor-pointer ${
-                isHighlighted
-                  ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
-                  : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-50'
-              }`}
-            >
-              <span className={`w-2 h-2 rounded-full ${colors.dot}`}></span>
-              <span>{loc.name.split('(')[0].trim()}</span>
-            </button>
-          );
-        })}
       </div>
 
       {/* Map Legend (3 Distinct Categories) */}
