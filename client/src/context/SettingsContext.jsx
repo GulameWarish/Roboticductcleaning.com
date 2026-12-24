@@ -33,7 +33,7 @@ const defaultSettings = {
     mapUrl: 'https://maps.app.goo.gl/zvrFvdejoQck8SRy6',
   },
   keralaOffice: {
-    title: 'Keralam Aircon Private Limited (Kerala Hub)',
+    title: 'Kochi Regional Office (Kerala)',
     address: '16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102',
     city: 'Aluva, Kochi',
     state: 'Kerala',
@@ -43,7 +43,7 @@ const defaultSettings = {
     mapUrl: 'https://maps.app.goo.gl/DWyJxri8V8JnpqzM8',
   },
   aluvaOffice: {
-    title: 'Keralam Aircon Private Limited (Kochi)',
+    title: 'Kochi Regional Office',
     address: '16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102',
     city: 'Aluva, Kochi',
     state: 'Kerala',

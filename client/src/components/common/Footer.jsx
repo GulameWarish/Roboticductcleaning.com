@@ -87,7 +87,7 @@ const Footer = () => {
           {/* Col 4: Kerala Regional Hub (Thrissur & Kochi) */}
           <div className="space-y-2">
             <h3 className="font-heading font-bold text-slate-900 text-sm mb-3">
-              Keralam Aircon Pvt. Ltd. (Kerala)
+              Kochi Regional Office (Kerala)
             </h3>
             <p className="text-slate-600 leading-relaxed">
               {settings.keralaOffice?.address ||

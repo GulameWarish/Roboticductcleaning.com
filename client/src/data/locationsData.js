@@ -310,7 +310,7 @@ export const PAN_INDIA_LOCATIONS = [
     slug: 'kochi',
     state: 'Kerala',
     region: 'South India',
-    hubOffice: 'Keralam Aircon Private Limited, 16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102',
+    hubOffice: 'Kochi Regional Office, 16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102',
     phone: '+91 88969 21318',
     email: 'kerala@roboticductcleaning.com',
     servicesAvailable: [

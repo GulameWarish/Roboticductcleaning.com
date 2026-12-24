@@ -144,7 +144,7 @@ const CompanyProfileModal = () => {
                 </div>
               </div>
               <div className="p-3 border border-slate-200 rounded-lg">
-                <div className="font-bold text-navy-900">Keralam Aircon Private Limited (Kochi):</div>
+                <div className="font-bold text-navy-900">Kochi Regional Office(Kochi):</div>
                 <div className="text-slate-600 mt-0.5">
                   {settings.keralaOffice?.address || '16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102'}
                 </div>

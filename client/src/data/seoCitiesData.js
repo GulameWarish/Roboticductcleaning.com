@@ -715,11 +715,11 @@ export const SEO_CITY_PAGES = {
       'Kitchen exhaust cleaning Aluva Kochi',
       'Duct cleaning Kerala',
     ],
-    seoTitle: 'Duct Cleaning in Kochi & Aluva | Keralam Aircon Pvt. Ltd. – HVAC & Kitchens',
+    seoTitle: 'Duct Cleaning in Kochi & Aluva | Kochi Regional Office– HVAC & Kitchens',
     seoDescription:
-      'Regional South India hub in Aluva, Kochi (Keralam Aircon Private Limited). Certified AC, HVAC, hospital, and resort kitchen duct cleaning across Ernakulam & Kerala.',
+      'Regional South India hub in Aluva, Kochi (Kochi Regional Office). Certified AC, HVAC, hospital, and resort kitchen duct cleaning across Ernakulam & Kerala.',
     localIntro:
-      'Backed by our Kerala regional hub — Keralam Aircon Private Limited at 16/557A, Konathedath Road, Kunnumpuram, Desom, Aluva, Kochi — we deliver rapid-response HVAC sanitization, mold remediation, and kitchen exhaust degreasing across Ernakulam, Kakkanad Infopark, CIAL, and Thrissur.',
+      'Backed by our Kerala regional hub — Kochi Regional Officeat 16/557A, Konathedath Road, Kunnumpuram, Desom, Aluva, Kochi — we deliver rapid-response HVAC sanitization, mold remediation, and kitchen exhaust degreasing across Ernakulam, Kakkanad Infopark, CIAL, and Thrissur.',
     climateChallenge:
       'Kerala’s tropical monsoon climate causes rapid fungal mold, black mildew, and musty odors inside AC ducts and AHUs if not sanitized regularly.',
     industrialZones: [
@@ -738,7 +738,7 @@ export const SEO_CITY_PAGES = {
     localFaqs: [
       {
         q: 'Where is your Kochi / Kerala office located?',
-        a: 'Our Kerala hub (Keralam Aircon Private Limited) is at 16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102.',
+        a: 'Our Kerala hub (Kochi Regional Office) is at 16/557A, Konathedath Road, PO, Kunnumpuram, Desom, Aluva, Kochi, Keralam 683102.',
       },
       {
         q: 'How do you treat monsoon mold and musty AC odors in Kochi?',

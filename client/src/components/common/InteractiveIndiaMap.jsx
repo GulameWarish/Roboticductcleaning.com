@@ -28,7 +28,7 @@ const locations = [
   },
   {
     id: 'kerala',
-    name: 'Kochi (Keralam Aircon Pvt. Ltd.)',
+    name: 'Kochi (Regional Office)',
     state: 'Kerala',
     pinType: 'office', // Blue: Normal / Branch Office
     top: '87.0%',
