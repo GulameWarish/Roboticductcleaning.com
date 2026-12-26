@@ -997,10 +997,10 @@ const HomePage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-xl mx-auto mb-12">
             <h2 className="text-3xl sm:text-4xl font-heading font-black text-slate-900 tracking-tight">
-              Request a Site Assessment
+              Request a Site Assessment &amp; Online Quote
             </h2>
             <p className="text-slate-600 text-sm mt-2">
-              Tell us about your facility and requirements. Our engineering team will review and respond promptly.
+              Get an online air duct cleaning quote for commercial HVAC, industrial, or whole house vent cleaning &amp; duct and vent cleaning services near you.
             </p>
           </div>
 

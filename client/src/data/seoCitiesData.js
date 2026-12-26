@@ -14,6 +14,8 @@ export const SEO_CITY_PAGES = {
       'Manual duct cleaning Delhi',
       'Commercial duct cleaning New Delhi',
       'Residential AC duct cleaning Delhi',
+      'Whole house vent cleaning Delhi',
+      'AHU duct cleaning Delhi',
       'Robotic duct cleaning Delhi',
     ],
     seoTitle: 'Duct Cleaning in Delhi | AC, HVAC, Manual & Robotic Duct Cleaning Services',
@@ -25,10 +27,11 @@ export const SEO_CITY_PAGES = {
       'High ambient PM2.5/PM10 particulate matter and post-monsoon humidity trigger fungal spore growth inside AHU coils and supply ducts across Delhi.',
     industrialZones: [
       'Connaught Place & Barakhamba Road Commercial Towers',
-      'Okhla Industrial Area Phases 1, 2 & 3',
-      'Paschim Vihar & Saket Hospital Corridors',
+      'Okhla Industrial Area Phases 1, 2 & 3 & Mohan Cooperative IT Estate',
+      'Paschim Vihar, Saket & AIIMS/Vasant Kunj Hospital Corridors',
       'Aerocity Hospitality District & Mahipalpur',
-      'Nehru Place & Rohini Commercial Complexes',
+      'Nehru Place, Jasola District Centre & Rohini Commercial Complexes',
+      'South Delhi & Lutyens Residential Bungalows (VRF / Central AC)',
     ],
     industriesServed: [
       'Super-Specialty Hospitals & NABH Clinics',
@@ -68,8 +71,10 @@ export const SEO_CITY_PAGES = {
     primaryKeyword: 'Duct Cleaning in Noida',
     secondaryKeywords: [
       'Commercial duct cleaning Noida',
+      'Commercial HVAC cleaning Noida',
       'HVAC duct cleaning Noida',
       'Office duct cleaning Sector 62 Noida',
+      'AHU duct cleaning Noida IT Parks',
       'AC duct cleaning Greater Noida',
       'Robotic duct cleaning Noida',
     ],
@@ -81,14 +86,14 @@ export const SEO_CITY_PAGES = {
     climateChallenge:
       'Ongoing expressway construction dust and high-occupancy IT shifts overload AHU pre-filters and coat VAV terminal boxes.',
     industrialZones: [
-      'Sector 62 & Sector 63 IT/ITES Tech Corridor',
-      'Noida Expressway Sectors 125, 126, 135 & 142',
-      'Sector 18 Commercial & Mall Precinct',
-      'Noida Phase-2 & Greater Noida Knowledge Park',
+      'Sector 62 & Sector 63 IT Parks (Stellar, Candor, Unitech Infospace)',
+      'Noida Expressway Sectors 125, 126, 135 & 142 (Advant Navis, Assotech)',
+      'Sector 18 Commercial, Mall & Residential High-Rise Precinct',
+      'Noida Phase-2, Film City & Greater Noida Knowledge Park',
     ],
     industriesServed: [
-      'IT Parks & BPO Campuses',
-      'Shopping Malls & Multiplexes',
+      'IT Parks, Data Centers & BPO Campuses',
+      'Shopping Malls, Multiplexes & Residential VRF Towers',
       'Multi-Specialty Hospitals in Sector 27 & 128',
       'Electronics & Manufacturing Plants in Phase-2',
     ],
@@ -114,9 +119,11 @@ export const SEO_CITY_PAGES = {
     secondaryKeywords: [
       'HVAC duct cleaning Gurugram',
       'Commercial duct cleaning Cyber City Gurgaon',
+      'Commercial duct cleaning services Gurgaon',
       'Kitchen exhaust duct cleaning Gurgaon',
       'Industrial duct cleaning Manesar',
       'AC duct cleaning DLF Gurgaon',
+      'Whole house vent cleaning Gurgaon',
     ],
     seoTitle: 'Duct Cleaning in Gurgaon (Gurugram) | HVAC, Kitchen Exhaust & AC Ducts',
     seoDescription:
@@ -126,10 +133,11 @@ export const SEO_CITY_PAGES = {
     climateChallenge:
       'Aravalli dust storms and dense urban traffic particulate rapidly foul fresh-air intakes and commercial kitchen exhaust risers.',
     industrialZones: [
-      'DLF Cyber City & CyberHub',
-      'Udyog Vihar Phases 1–5',
-      'Golf Course Road & Sohna Road Corporate Towers',
+      'DLF Cyber City (Infinity Towers, CyberHub, Cyber Green) & One Horizon Center',
+      'Udyog Vihar Phases 1–5 IT & Corporate Parks',
+      'Golf Course Road, MG Road & Sohna Road Corporate & Hospital Corridors',
       'IMT Manesar Automotive & Manufacturing Hub',
+      'DLF Phases 1–5 Luxury Villas & Condominiums (VRF AC)',
     ],
     industriesServed: [
       'Corporate Towers & Co-Working Hubs',
@@ -199,8 +207,10 @@ export const SEO_CITY_PAGES = {
     secondaryKeywords: [
       'AC duct cleaning Lucknow',
       'HVAC duct cleaning Lucknow',
+      'AHU duct cleaning Lucknow',
       'Kitchen exhaust duct cleaning Lucknow',
       'Duct cleaning company in Lucknow',
+      'Whole house vent cleaning Lucknow',
       'Robotic duct cleaning Lucknow',
     ],
     seoTitle: 'Duct Cleaning in Lucknow | Shukla Enterprises HQ (Since 1995) – AC & HVAC',
@@ -211,11 +221,11 @@ export const SEO_CITY_PAGES = {
     climateChallenge:
       'Intense North Indian summer dust followed by high monsoon humidity causes heavy dust-cake and microbial biofilm inside central AC ducts.',
     industrialZones: [
-      'Gomti Nagar & Vibhuti Khand Corporate Enclave',
+      'HCL IT City (Chak Ganjaria) & Gomti Nagar / Vibhuti Khand IT & Corporate Enclave',
+      'Shaheed Path Super-Specialty Hospitals & Mall Corridor (Medanta, SGPGI, KGMU Belt)',
       'Hazratganj & Naka Hindola Commercial Core',
-      'Amausi & Nadarganj Industrial Areas',
-      'Chinhat & Kursi Road Industrial Belts',
-      'Shaheed Path Hospitals & Mall Corridor',
+      'Amausi, Nadarganj, Chinhat & Kursi Road Industrial Belts',
+      'Gomti Nagar Extension, Sushant Golf City & Aliganj Villas / Residential Estates',
     ],
     industriesServed: [
       'Government & Institutional Buildings',
@@ -378,8 +388,10 @@ export const SEO_CITY_PAGES = {
     primaryKeyword: 'Duct Cleaning in Hyderabad',
     secondaryKeywords: [
       'Robotic duct cleaning Hyderabad',
+      'Robotic duct cleaning services Hyderabad',
       'Pharma cleanroom duct cleaning Hyderabad',
       'HVAC duct cleaning Hitec City',
+      'AHU duct cleaning Financial District Hyderabad',
       'Kitchen exhaust cleaning Hyderabad',
     ],
     seoTitle: 'Duct Cleaning in Hyderabad | Robotic, Pharma Cleanroom & HVAC Ducts',
@@ -390,10 +402,11 @@ export const SEO_CITY_PAGES = {
     climateChallenge:
       'Dry Deccan plateau dust followed by intense cooling demands in large data centers and pharma AHUs.',
     industrialZones: [
-      'Hitec City, Madhapur & Gachibowli',
+      'HITEC City (Cyber Towers, Mindspace, Raheja IT Park) & Madhapur',
+      'Gachibowli, Waverock & Financial District IT Campuses',
       'Genome Valley Biotech & Pharma Hub',
       'Jeedimetla & Balanagar Industrial Estates',
-      'Banjara Hills & Jubilee Hills Hospitality',
+      'Banjara Hills, Jubilee Hills & Somajiguda Hospitals & Luxury Villas',
     ],
     industriesServed: [
       'Pharmaceutical & Biotech Cleanrooms',
@@ -417,10 +430,12 @@ export const SEO_CITY_PAGES = {
     state: 'Karnataka',
     primaryKeyword: 'Duct Cleaning in Bangalore',
     secondaryKeywords: [
+      'Robotic duct cleaning services in Bangalore',
       'HVAC duct cleaning Bangalore',
       'Commercial duct cleaning Bengaluru',
       'AC duct cleaning Bangalore',
       'Kitchen exhaust cleaning Bangalore',
+      'Whole house vent cleaning Bangalore',
       'Robotic duct cleaning Bengaluru',
     ],
     seoTitle: 'Duct Cleaning in Bangalore (Bengaluru) | HVAC, IT Park & Kitchen Exhaust',
@@ -431,10 +446,11 @@ export const SEO_CITY_PAGES = {
     climateChallenge:
       'Urban construction dust, tree pollen, and mild dampness foster allergen and mold buildup inside AHU plenums and VRF ducts.',
     industrialZones: [
-      'Whitefield EPIP & ITPL Tech Zone',
-      'Electronic City Phases 1 & 2',
-      'Outer Ring Road (Bellandur – Marathahalli) & Manyata Tech Park',
-      'Peenya Industrial Area',
+      'Whitefield EPIP, ITPL & Prestige Shantiniketan Tech Zone',
+      'Outer Ring Road (Bellandur – Marathahalli: Ecospace, Cessna, Bagmane) & Manyata Tech Park',
+      'Electronic City Phases 1 & 2 IT Campuses',
+      'Peenya Industrial Area & Aerospace Parks',
+      'Indiranagar, Koramangala & Sadashivanagar Hospitals, Breweries & Luxury Villas',
     ],
     industriesServed: [
       'IT Campuses & R&D Centers',
@@ -501,6 +517,8 @@ export const SEO_CITY_PAGES = {
       'Commercial duct cleaning Kolkata',
       'Kitchen exhaust cleaning Park Street Kolkata',
       'HVAC duct cleaning Salt Lake Sector V',
+      'IT park duct cleaning New Town Kolkata',
+      'Whole house vent cleaning Kolkata',
       'Industrial duct cleaning Hooghly',
     ],
     seoTitle: 'Duct Cleaning in Kolkata | Salt Lake Sector V, Park Street & Hooghly',
@@ -511,10 +529,11 @@ export const SEO_CITY_PAGES = {
     climateChallenge:
       'Tropical monsoon humidity and heavy soot/grease in commercial kitchens require routine anti-microbial duct treatment and bare-metal degreasing.',
     industrialZones: [
-      'Salt Lake Sector V & Rajarhat New Town',
-      'Park Street & Camac Street Hospitality',
-      'Serampore, Hooghly & Howrah Industrial Belt',
-      'Taratala Industrial Estate',
+      'Salt Lake Sector V IT Parks (Technopolis, DLF IT Park, Bengal Intelligent Park)',
+      'Rajarhat New Town (Ecospace Business Park, Candor TechSpace, Unitech Infospace)',
+      'EM Bypass & Alipore Multi-Specialty Hospital Corridors',
+      'Park Street, Camac Street & Ballygunge Hospitality & Residential VRF Homes',
+      'Serampore, Hooghly, Howrah & Taratala Industrial Belt',
     ],
     industriesServed: [
       'Heritage Hotels & Restaurants',
@@ -712,21 +731,23 @@ export const SEO_CITY_PAGES = {
     secondaryKeywords: [
       'AC duct cleaning Kochi',
       'HVAC duct cleaning Ernakulam',
+      'Infopark Kakkanad duct cleaning Kochi',
       'Kitchen exhaust cleaning Aluva Kochi',
+      'Whole house vent cleaning Kerala',
       'Duct cleaning Kerala',
     ],
-    seoTitle: 'Duct Cleaning in Kochi & Aluva | Kochi Regional Office– HVAC & Kitchens',
+    seoTitle: 'Duct Cleaning in Kochi & Aluva | Kochi Regional Office – HVAC & Kitchens',
     seoDescription:
-      'Regional South India hub in Aluva, Kochi (Kochi Regional Office). Certified AC, HVAC, hospital, and resort kitchen duct cleaning across Ernakulam & Kerala.',
+      'Regional South India hub in Aluva, Kochi (Kochi Regional Office). Certified AC, HVAC, hospital, Infopark, and resort kitchen duct cleaning across Ernakulam & Kerala.',
     localIntro:
-      'Backed by our Kerala regional hub — Kochi Regional Officeat 16/557A, Konathedath Road, Kunnumpuram, Desom, Aluva, Kochi — we deliver rapid-response HVAC sanitization, mold remediation, and kitchen exhaust degreasing across Ernakulam, Kakkanad Infopark, CIAL, and Thrissur.',
+      'Backed by our Kerala regional hub — Kochi Regional Office at 16/557A, Konathedath Road, Kunnumpuram, Desom, Aluva, Kochi — we deliver rapid-response HVAC sanitization, mold remediation, and kitchen exhaust degreasing across Ernakulam, Kakkanad Infopark, SmartCity, CIAL, Thrissur, Kozhikode, and Thiruvananthapuram.',
     climateChallenge:
       'Kerala’s tropical monsoon climate causes rapid fungal mold, black mildew, and musty odors inside AC ducts and AHUs if not sanitized regularly.',
     industrialZones: [
       'Aluva & Desom Industrial Corridor',
-      'Kakkanad Infopark & SmartCity',
-      'Kalamassery & Ambalamugal Industrial Belt',
-      'CIAL Airport Catering & Ernakulam Marine Drive',
+      'Kakkanad Infopark (Phases 1 & 2) & SmartCity Kochi',
+      'Edappally, Kalamassery & Ambalamugal Hospital & Industrial Belt',
+      'CIAL Airport Catering, Marine Drive & Pan-Kerala Hospitality (Thrissur, Trivandrum, Kozhikode)',
     ],
     industriesServed: [
       'Medical Tourism & Multi-Specialty Hospitals',
@@ -743,6 +764,173 @@ export const SEO_CITY_PAGES = {
       {
         q: 'How do you treat monsoon mold and musty AC odors in Kochi?',
         a: 'We combine mechanical duct scrubbing and HEPA extraction with EPA-approved anti-microbial biocidal fogging and AHU coil sanitization.',
+      },
+    ],
+  },
+
+  'duct-cleaning-bhopal': {
+    slug: 'duct-cleaning-bhopal',
+    city: 'Bhopal',
+    region: 'Central India',
+    state: 'Madhya Pradesh',
+    primaryKeyword: 'Duct Cleaning in Bhopal',
+    secondaryKeywords: [
+      'HVAC duct cleaning Bhopal',
+      'Commercial duct cleaning services Bhopal',
+      'AC duct cleaning Arera Colony Bhopal',
+      'Industrial duct cleaning Mandideep',
+      'Robotic duct cleaning Bhopal',
+    ],
+    seoTitle: 'Duct Cleaning in Bhopal | HVAC, Mandideep Industrial & Hospital Ducts',
+    seoDescription:
+      'Certified HVAC, AC, and industrial duct cleaning in Bhopal & Mandideep. Serving MP Nagar offices, Badwai IT Park, AIIMS Bhopal, hotels, and central AC homes.',
+    localIntro:
+      'Bhopal combines government secretariats, AIIMS & multi-specialty hospitals, Badwai IT Park, and heavy engineering/pharma plants in Mandideep & Govindpura. Our Central India mobile team provides both mechanical rotary-brush HEPA duct cleaning and 4K robotic CCTV inspection.',
+    climateChallenge:
+      'Extreme Central Indian summer heat followed by heavy lake-basin monsoon humidity promotes fine dust accumulation and fungal growth in AHU coils and supply ducts.',
+    industrialZones: [
+      'Mandideep & Govindpura Industrial Areas',
+      'IT Park Badwai & MP Nagar Commercial Hub',
+      'AIIMS Bhopal, Saket Nagar & Arera Colony Hospital Corridors',
+      'Hoshangabad Road Malls, Hotels & Residential VRF Homes',
+    ],
+    industriesServed: [
+      'Pharmaceutical & Engineering Plants (Mandideep)',
+      'Hospitals & Medical Institutes',
+      'IT Parks, Banks & Government Secretariats',
+      'Hotels, Banquet Kitchens & VRF Residences',
+    ],
+    localProject: null,
+    localFaqs: [
+      {
+        q: 'Do you cover Mandideep and Govindpura industrial estates near Bhopal?',
+        a: 'Yes, our Central India crew mobilizes directly to Mandideep, Govindpura, and Bhopal city for industrial exhaust, AHU, and chiller tube cleaning.',
+      },
+      {
+        q: 'Can you clean hospital HVAC ducts in Bhopal without disrupting ICU or OT schedules?',
+        a: 'Yes. We use HEPA H14 negative-air containment and schedule night or phased wing shutdowns for zero cross-contamination.',
+      },
+    ],
+  },
+
+  'duct-cleaning-jabalpur': {
+    slug: 'duct-cleaning-jabalpur',
+    city: 'Jabalpur',
+    region: 'Central India',
+    state: 'Madhya Pradesh',
+    primaryKeyword: 'Duct Cleaning in Jabalpur',
+    secondaryKeywords: [
+      'HVAC duct cleaning Jabalpur',
+      'Industrial duct cleaning Richhai Jabalpur',
+      'AC duct cleaning Jabalpur',
+      'Commercial duct cleaning Jabalpur',
+    ],
+    seoTitle: 'Duct Cleaning in Jabalpur | Industrial, Hospital & AC Duct Cleaning',
+    seoDescription:
+      'Professional HVAC, industrial, and AC duct cleaning in Jabalpur. Serving Richhai & Adhartal industrial areas, Bargi Hills IT Park, defense establishments, and hospitals.',
+    localIntro:
+      'Serving Jabalpur’s defense and ordinance establishments, Bargi Hills IT Park, Netaji Subhash Chandra Bose Medical College, and Richhai/Adhartal industrial corridors with NADCA-aligned mechanical and robotic duct decontamination.',
+    climateChallenge:
+      'Dry summer dust storms and seasonal humidity degrade AHU heat-exchange efficiency and trigger dust-cake buildup across institutional ductwork.',
+    industrialZones: [
+      'Richhai & Adhartal Industrial Areas',
+      'IT Park Bargi Hills & Civil Lines Commercial Core',
+      'Vijay Nagar, Wright Town & Napier Town Hospitals & Offices',
+      'Defense & Institutional Campuses',
+    ],
+    industriesServed: [
+      'Defense & Heavy Engineering Units',
+      'Medical Colleges & Multi-Specialty Hospitals',
+      'IT Park Offices & Commercial Complexes',
+      'Hotels & Central AC Residences',
+    ],
+    localProject: null,
+    localFaqs: [
+      {
+        q: 'Do you provide both robotic CCTV inspection and manual brush-vacuum cleaning in Jabalpur?',
+        a: 'Yes. We inspect ductwork via 4K robotic crawlers first and execute targeted mechanical brush + HEPA vacuum extraction with before/after video logs.',
+      },
+    ],
+  },
+
+  'duct-cleaning-panipat': {
+    slug: 'duct-cleaning-panipat',
+    city: 'Panipat (Haryana)',
+    region: 'North India',
+    state: 'Haryana',
+    primaryKeyword: 'Duct Cleaning in Panipat',
+    secondaryKeywords: [
+      'Industrial duct cleaning Panipat',
+      'HVAC duct cleaning Haryana',
+      'Textile mill duct cleaning Panipat',
+      'DG stack cleaning Panipat',
+      'Commercial duct cleaning Panipat',
+    ],
+    seoTitle: 'Duct Cleaning in Panipat, Haryana | Industrial, Textile & HVAC Ducts',
+    seoDescription:
+      'Heavy-duty industrial, textile lint, DG stack, and commercial HVAC duct cleaning in Panipat & Haryana GT Road belt. Mobilized rapidly from our Delhi NCR hub.',
+    localIntro:
+      'Panipat is Haryana’s premier textile, refinery, and petrochemical hub. Lint fibers in spinning/weaving mills, soot in refinery utility buildings, and highway dust along GT Road rapidly choke HVAC and exhaust ducts. Mobilized directly from our Delhi regional hub, we deliver specialized industrial and commercial duct cleaning.',
+    climateChallenge:
+      'Dense cotton/polyester lint fibers combined with NCR PM2.5 particulate create severe fire hazards and airflow blockages in mill ventilation ducts.',
+    industrialZones: [
+      'Panipat Refinery & Petrochemical Township',
+      'HUDA Sector 25 & Sector 29 Textile & Handloom Industrial Belts',
+      'GT Road Commercial Towers, Malls & Hospitals',
+      'Sonipat – Panipat – Karnal Industrial Corridor',
+    ],
+    industriesServed: [
+      'Textile, Spinning & Carpet Manufacturing Mills',
+      'Petrochemical & Refinery Utility Buildings',
+      'Hospitals, Malls & Highway Hospitality',
+      'Industrial DG Stacks & Boiler Exhausts',
+    ],
+    localProject: null,
+    localFaqs: [
+      {
+        q: 'Can you remove combustible textile lint from Panipat mill ventilation ducts?',
+        a: 'Yes. We use spark-safe mechanical rotary brushes and high-CFM HEPA/industrial dust collectors to clear lint buildup from long mill risers and humidification ducts.',
+      },
+    ],
+  },
+
+  'duct-cleaning-jammu-kashmir': {
+    slug: 'duct-cleaning-jammu-kashmir',
+    city: 'Jammu & Kashmir (Srinagar & Jammu)',
+    region: 'North India',
+    state: 'Jammu & Kashmir',
+    primaryKeyword: 'Duct Cleaning in Jammu & Kashmir',
+    secondaryKeywords: [
+      'HVAC duct cleaning Srinagar',
+      'Duct cleaning Jammu',
+      'Hospital duct cleaning AIIMS Vijaypur SKIMS',
+      'Hotel heating duct cleaning Gulmarg Kashmir',
+      'Industrial duct cleaning Bari Brahmana Jammu',
+    ],
+    seoTitle: 'Duct Cleaning in Jammu & Kashmir | Srinagar & Jammu HVAC & Heating Ducts',
+    seoDescription:
+      'Certified HVAC, winter heating duct, hospital AHU, and hotel exhaust cleaning in Jammu & Srinagar (J&K). Serving Bari Brahmana, Rangreth, AIIMS Vijaypur & Gulmarg.',
+    localIntro:
+      'Across Jammu’s Bari Brahmana industrial belt and Srinagar/Gulmarg’s high-altitude hospitality and healthcare facilities, central heating and HVAC ducts run continuously in sealed winter envelopes. Shukla Enterprises deploys specialized North India crews for heating-duct sanitization, soot removal, and kitchen exhaust degreasing.',
+    climateChallenge:
+      'Sub-zero winter recirculation and biomass/diesel heating soot inside sealed buildings trap allergens, mold spores, and grease inside supply and exhaust ducts.',
+    industrialZones: [
+      'Bari Brahmana & Samba Industrial Complexes (Jammu)',
+      'Rangreth & Lassipora Industrial Estates (Srinagar / Pulwama)',
+      'AIIMS Vijaypur, GMC Jammu & SKIMS Soura Hospital Corridors',
+      'Dal Lake, Residency Road & Gulmarg Luxury Hotels & Resorts',
+    ],
+    industriesServed: [
+      'Luxury Hotels, Resorts & Winter Heating Systems',
+      'Government Medical Colleges & Super-Specialty Hospitals',
+      'Pharma & Food Processing Units (Bari Brahmana / Lassipora)',
+      'Commercial Malls & Institutional Campuses',
+    ],
+    localProject: null,
+    localFaqs: [
+      {
+        q: 'Do you service both Jammu and Srinagar / Kashmir valley for commercial HVAC duct cleaning?',
+        a: 'Yes, our North India field teams mobilize for scheduled commercial, hospital, hotel, and industrial contracts across Jammu, Bari Brahmana, Srinagar, and Gulmarg.',
       },
     ],
   },

@@ -58,7 +58,7 @@ const QuickServiceQuoteForm = ({ serviceName = 'Duct Cleaning Service' }) => {
     >
       <div className="flex items-center justify-between gap-2">
         <h3 className="text-sm font-heading font-bold text-white uppercase tracking-wider">
-          Get a Quick {serviceName} Quote (4-Field Instant Request)
+          Online Air Duct Cleaning Quote — {serviceName} (4-Field Instant Request)
         </h3>
         <span className="text-[11px] font-semibold text-emerald-400">Reply within 2 hrs</span>
       </div>

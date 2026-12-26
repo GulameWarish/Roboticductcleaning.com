@@ -55,7 +55,6 @@ const ServicesPage = () => {
     'pharmaceutical-cleanroom-cleaning': '/images/services_v2/cleanroom_engineers.webp',
     'kitchen-exhaust-duct-cleaning': '/images/services_v2/kitchen_hood_clean_2.webp',
     'dg-stack-cleaning': '/images/services_v2/chimney_factory_stack_1.webp',
-    'ahu-cleaning': '/images/services_v2/hvac_rooftop_ahu_blowers.webp',
     'cctv-duct-inspection': '/images/services_v2/robotic_cctv_collage.webp',
     'duct-cleaning-amc': '/images/services_v2/hvac_ahu_hall_clean.webp',
   };

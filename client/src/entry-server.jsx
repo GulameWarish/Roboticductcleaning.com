@@ -30,6 +30,7 @@ import BlogDetailPage from './pages/BlogDetailPage';
 import SeoCityLandingPage from './pages/SeoCityLandingPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsPage from './pages/TermsPage';
+import InternationalProjectsPage from './pages/InternationalProjectsPage';
 import { SEO_CITY_PAGES, SERVICE_CITY_PAGES } from './data/seoCitiesData';
 
 const SsrLayout = () => (
@@ -71,6 +72,7 @@ export function render(url) {
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                 <Route path="/terms-and-conditions" element={<TermsPage />} />
+                <Route path="/international-projects" element={<InternationalProjectsPage />} />
                 {[...Object.keys(SEO_CITY_PAGES), ...Object.keys(SERVICE_CITY_PAGES)].map((seoSlug) => (
                   <Route
                     key={seoSlug}

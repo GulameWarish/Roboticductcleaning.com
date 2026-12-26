@@ -66,10 +66,10 @@ const CorporateSolutionsPage = () => {
               Enterprise Partnerships & AMCs
             </span>
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-white tracking-tight">
-              Corporate Duct Maintenance & AMC Solutions
+              Enterprise Air Duct Cleaning &amp; Corporate AMC Solutions
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Standardized nationwide Service Level Agreements (SLAs), multi-location volume discounts, and 24x7 night-shift rapid mobilization for India's largest facility management enterprises.
+              Standardized nationwide Service Level Agreements (SLAs), multi-location commercial duct cleaning services, and 24x7 night-shift rapid mobilization for India's largest facility management enterprises.
             </p>
           </div>
         </div>

@@ -206,8 +206,8 @@ export const servicesData = {
     division: 'kitchen',
     category: 'Commercial Kitchen Fire Safety',
     badge: 'NFPA 96 & IKECA Bare Metal Fire Compliance',
-    shortDescription: 'NFPA 96 fire safety compliance degreasing of kitchen hoods, horizontal/vertical exhaust ductwork, baffle filters, dampers, and rooftop centrifugal blowers.',
-    fullDescription: 'Our commercial kitchen exhaust cleaning service is engineered to eliminate flammable grease and carbon fuel sources from culinary ventilation systems. Strictly adhering to NFPA 96 (Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations) and IKECA standards, we clean from the cooking canopy hood through the entire vertical/horizontal ductwork run up to the rooftop exhaust fan, restoring your system down to bare metal.',
+    shortDescription: 'NFPA 96 fire safety compliance hood vent cleaning services & degreasing of kitchen hoods, horizontal/vertical exhaust ductwork, baffle filters, dampers, and rooftop centrifugal blowers.',
+    fullDescription: 'Our commercial kitchen exhaust and hood vent cleaning services are engineered to eliminate flammable grease and carbon fuel sources from culinary ventilation systems. Strictly adhering to NFPA 96 (Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations) and IKECA standards, we clean from the cooking canopy hood through the entire vertical/horizontal ductwork run up to the rooftop exhaust fan, restoring your system down to bare metal.',
     heroImage: '/images/services_v2/kitchen_hood_clean_1.webp',
     standards: ['NFPA 96 Fire Safety Standard', 'IKECA Certified Cleaning Specifications', 'Local Fire Department Compliance', 'FSSAI Commercial Hygiene Guidelines'],
     problemsAddressed: [
@@ -402,8 +402,8 @@ export const servicesData = {
     division: 'hvac',
     category: 'Central Chiller Plants & Cooling Towers',
     badge: 'Condenser Tube Descaling & Bio-Wash',
-    shortDescription: 'Mechanical rotary tube cleaning, condenser water loop descaling, cooling tower cleaning, and chemical bio-flushing to optimize chiller efficiency.',
-    fullDescription: 'Our Chiller Water Cleaning Services provide certified descaling and mechanical tube scrubbing for commercial HVAC water-cooled chillers, condensers, and evaporator bundles. By eliminating thermal-insulating biological slime, scale, and algae from copper and cupronickel tubes, we dramatically boost heat exchange efficiency, reduce chiller compressor kW/ton energy consumption by up to 25%, and prevent costly emergency downtime.',
+    shortDescription: 'Mechanical rotary chiller tube cleaning, condenser water loop descaling, cooling tower cleaning, and chemical bio-flushing to optimize chiller efficiency.',
+    fullDescription: 'Our Chiller Water & Chiller Tube Cleaning Services provide certified descaling and mechanical tube scrubbing for commercial HVAC water-cooled chillers, condensers, and evaporator bundles. By eliminating thermal-insulating biological slime, scale, and algae from copper and cupronickel tubes, we dramatically boost heat exchange efficiency, reduce chiller compressor kW/ton energy consumption by up to 25%, and prevent costly emergency downtime.',
     heroImage: '/images/services_v2/chiller_condenser_tubes.webp',
     standards: ['ASHRAE Guideline 12 (Legionella Risk)', 'ISHRAE Chiller Maintenance Standard', 'ISO 14001 Environmental Safety'],
     problemsAddressed: [
@@ -1286,7 +1286,7 @@ export const servicesData = {
     badge: 'CPCB & Fire Safety Compliant',
     heroImage: '/images/services_v2/chimney_factory_stack_1.webp',
     shortDescription:
-      'High-rise diesel generator (DG) exhaust stack cleaning, carbon soot removal, and silencer descaling for hospitals, IT parks, factories, and commercial towers.',
+      'High-rise diesel generator (DG) stack cleaning, carbon soot removal, and silencer descaling for hospitals, IT parks, factories, and commercial towers.',
     fullDescription:
       'Diesel Generator (DG) exhaust stacks accumulate thick unburnt carbon, oily soot, and sulfur deposits that increase engine backpressure, trigger smoke alarms, and create fire hazards. Our specialized crews deploy top-down mechanical winch brushes, pneumatic rotary scrapers, and industrial HEPA/soot vacuum extraction to clean DG exhaust risers and acoustic silencers safely.',
     gallery: [
@@ -1355,9 +1355,9 @@ export const servicesData = {
     badge: 'NADCA & ASHRAE 62.1 Aligned',
     heroImage: '/images/services_v2/hvac_rooftop_ahu_blowers.webp',
     shortDescription:
-      'Deep Air Handling Unit (AHU) cooling coil descaling, blower wheel balancing, drain pan sanitization, and plenum decontamination for hospitals, offices, and pharma plants.',
+      'Deep Air Handling Unit (AHU) & AHU duct cleaning, cooling coil descaling, blower wheel balancing, drain pan sanitization, and plenum decontamination for hospitals, offices, and pharma plants.',
     fullDescription:
-      'Air Handling Units (AHUs) are the lungs of any central AC system. Biofilm on cooling coils, dust on blower impellers, and algae in condensate drain pans directly degrade indoor air quality and increase chiller power consumption. Our AHU cleaning service restores coil heat-transfer efficiency, airflow CFM, and hygienic air delivery.',
+      'Air Handling Units (AHUs) and connected supply/return plenums are the lungs of any central AC system. Biofilm on cooling coils, dust on blower impellers, and algae in condensate drain pans directly degrade indoor air quality and increase chiller power consumption. Our AHU duct cleaning and coil service restores heat-transfer efficiency, airflow CFM, and hygienic air delivery.',
     gallery: [
       {
         src: '/images/services_v2/hvac_rooftop_ahu_blowers.webp',
