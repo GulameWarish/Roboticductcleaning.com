@@ -10,7 +10,7 @@ import {
   Eye,
   Share2,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import SEO from '../components/common/SEO';
 
@@ -21,6 +21,10 @@ const BlogDetailPage = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (!HAS_REMOTE_API) {
+      setLoading(false);
+      return;
+    }
     const fetchBlog = async () => {
       setLoading(true);
       try {

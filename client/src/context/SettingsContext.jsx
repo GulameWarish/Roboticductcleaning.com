@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 
 const defaultSettings = {
   companyName: 'Robotic Duct Cleaning',
@@ -96,6 +96,7 @@ export const SettingsProvider = ({ children }) => {
   const [settings, setSettings] = useState(defaultSettings);
 
   const fetchSettings = async () => {
+    if (!HAS_REMOTE_API) return;
     try {
       const res = await API.get('/settings');
       if (res.data?.success && res.data?.settings) {

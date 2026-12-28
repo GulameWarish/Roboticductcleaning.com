@@ -12,7 +12,7 @@ import {
   Clock,
   FileCheck,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import SEO from '../components/common/SEO';
 import { getLocationBySlug, PAN_INDIA_LOCATIONS } from '../data/locationsData';
@@ -38,6 +38,11 @@ const LocationDetailPage = () => {
     if (staticLoc) {
       setLocation(staticLoc);
       setLoading(false);
+    }
+
+    if (!HAS_REMOTE_API) {
+      setLoading(false);
+      return;
     }
 
     const fetchLocationData = async () => {

@@ -21,7 +21,7 @@ import {
   Layers,
   MapPin,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import QuickServiceQuoteForm from '../components/common/QuickServiceQuoteForm';
 import { useSettings } from '../context/SettingsContext';
@@ -58,18 +58,20 @@ const ServiceDetailPage = () => {
         const fallback = getServiceBySlug(slug);
         let merged = { ...fallback };
 
-        try {
-          const res = await API.get(`/services/${slug}`);
-          if (res.data?.success && res.data.service) {
-            merged = {
-              ...fallback,
-              ...res.data.service,
-              gallery: fallback.gallery, // prioritize verified 5-image data
-              processQuestions: fallback.processQuestions, // prioritize verified process questions
-            };
+        if (HAS_REMOTE_API) {
+          try {
+            const res = await API.get(`/services/${slug}`);
+            if (res.data?.success && res.data.service) {
+              merged = {
+                ...fallback,
+                ...res.data.service,
+                gallery: fallback.gallery, // prioritize verified 5-image data
+                processQuestions: fallback.processQuestions, // prioritize verified process questions
+              };
+            }
+          } catch (apiErr) {
+            // Fallback to local data cleanly
           }
-        } catch (apiErr) {
-          // Fallback to local data cleanly
         }
 
         setService(merged);

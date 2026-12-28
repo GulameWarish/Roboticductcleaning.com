@@ -11,7 +11,7 @@ import {
   Wrench,
   Phone,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import { useSettings } from '../context/SettingsContext';
 import SEO from '../components/common/SEO';
@@ -26,6 +26,10 @@ const ProjectDetailPage = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (!HAS_REMOTE_API) {
+      setLoading(false);
+      return;
+    }
     const fetchProject = async () => {
       setLoading(true);
       try {

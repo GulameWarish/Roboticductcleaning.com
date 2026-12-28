@@ -9,7 +9,7 @@ import {
   ArrowRight,
   Shield,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import SEO from '../components/common/SEO';
 import BeforeAfterSlider from '../components/common/BeforeAfterSlider';
@@ -39,6 +39,7 @@ const ProjectsPage = () => {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
+    if (!HAS_REMOTE_API) return;
     const fetchProjects = async () => {
       try {
         const res = await API.get('/projects');

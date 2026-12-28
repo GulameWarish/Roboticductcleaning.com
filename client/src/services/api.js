@@ -1,7 +1,9 @@
 import axios from 'axios';
 
+export const HAS_REMOTE_API = Boolean(import.meta.env.VITE_API_URL);
+
 const API = axios.create({
-  baseURL: '/api/v1',
+  baseURL: import.meta.env.VITE_API_URL || '/api/v1',
   headers: {
     'Content-Type': 'application/json',
   },

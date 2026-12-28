@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Calendar, User, ArrowRight, BookOpen, Clock } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import SEO from '../components/common/SEO';
 
 const BlogsPage = () => {
@@ -12,6 +12,10 @@ const BlogsPage = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (!HAS_REMOTE_API) {
+      setLoading(false);
+      return;
+    }
     const fetchBlogs = async () => {
       try {
         const res = await API.get('/blogs');

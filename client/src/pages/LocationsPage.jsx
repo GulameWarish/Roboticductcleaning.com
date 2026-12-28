@@ -9,7 +9,7 @@ import {
   CheckCircle2,
   Building,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import SEO from '../components/common/SEO';
 import { PAN_INDIA_LOCATIONS } from '../data/locationsData';
@@ -20,6 +20,7 @@ const LocationsPage = () => {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
+    if (!HAS_REMOTE_API) return;
     const fetchLocations = async () => {
       try {
         const res = await API.get('/locations');

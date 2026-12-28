@@ -11,7 +11,7 @@ import {
   AlertTriangle,
   Building,
 } from 'lucide-react';
-import API from '../services/api';
+import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import { useSettings } from '../context/SettingsContext';
 import SEO from '../components/common/SEO';
@@ -25,6 +25,10 @@ const KitchenDivisionPage = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (!HAS_REMOTE_API) {
+      setLoading(false);
+      return;
+    }
     const fetchKitchenServices = async () => {
       try {
         const res = await API.get('/services?division=kitchen');
