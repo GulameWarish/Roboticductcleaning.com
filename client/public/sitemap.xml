@@ -180,6 +180,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
+  <url>
+    <loc>https://www.roboticductcleaning.com/services/submarine-duct-cleaning-services</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
 
   <url>
     <loc>https://www.roboticductcleaning.com/blog</loc>

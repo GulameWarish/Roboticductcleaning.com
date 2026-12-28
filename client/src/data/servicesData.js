@@ -1553,6 +1553,93 @@ export const servicesData = {
       },
     ],
   },
+
+  'submarine-duct-cleaning-services': {
+    slug: 'submarine-duct-cleaning-services',
+    title: 'Submarine Duct Cleaning Services',
+    division: 'industrial',
+    category: 'Marine & Submarine Ventilation Hygiene',
+    badge: 'Marine & Industrial Precision Cleaning',
+    heroImage: '/images/submarine/before-after-submarine.jpg',
+    shortDescription:
+      'High-precision Submarine Duct Cleaning Services using specialized tools and expert technicians to remove grease, dust, sludge, and hazardous buildup from complex marine & industrial duct systems.',
+    fullDescription:
+      'Industrial facilities and marine environments require high-precision duct cleaning to maintain safety, airflow efficiency, and hygiene. At Shukla Enterprises, we provide advanced Submarine Duct Cleaning Services using specialized tools and expert technicians to remove grease, dust, sludge, and hazardous buildup from complex duct systems. Before Cleaning: Duct systems often accumulate heavy deposits of dust, oil residue, grease, and industrial contaminants that restrict airflow, increase energy consumption, and create serious safety risks. After Cleaning: Our professional team ensures a deep and thorough cleaning, restoring proper airflow, improving system efficiency, and helping maintain a safer working environment.',
+    standards: [
+      'Detailed Duct Inspection & Documentation',
+      'Confined-Space Marine & Industrial Safety',
+      'High-Pressure & HEPA Extraction Protocols',
+      'Before & After Service Verification',
+    ],
+    problemsAddressed: [
+      'Heavy deposits of dust, oil residue, grease, and industrial contaminants restricting airflow',
+      'Increased energy consumption and HVAC/ventilation blower overload in marine & industrial ducts',
+      'Fire, smoke, and hazardous buildup inside complex pressure-hull and machinery duct systems',
+      'Poor indoor air quality in sealed marine compartments and industrial environments',
+    ],
+    equipmentUsed: [
+      'Detailed 4K CCTV & Borescope Duct Inspection Systems',
+      'High-Pressure Cleaning & Specialized Marine Rotary Equipment',
+      'Industrial HEPA Vacuum & Sludge/Grease Extraction Units',
+      'Complete Before & After Service Photo-Video Documentation Kit',
+    ],
+    gallery: [
+      {
+        src: '/images/submarine/before-after-submarine.jpg',
+        label: 'Image 1: Before & After Submarine Cleaning',
+        title: 'Before & After Submarine & Marine Cleaning Comparison',
+        whatIsThis: 'Before Cleaning: heavy buildup, residue, and contaminants restricting performance. After Cleaning: deep restoration improving system efficiency and operational safety.',
+        technicalDetail: 'High-pressure cleaning and specialized extraction with complete before & after documentation.',
+        badge: 'Before & After',
+      },
+      {
+        src: '/images/submarine/sub-1.jpg',
+        label: 'Image 2: Marine & Submarine Ventilation Assessment',
+        title: 'Pre-Cleaning Submarine Hull & Air Intake Inspection',
+        whatIsThis: 'Detailed inspection of marine & submarine ventilation induction trunks and confined duct runs prior to cleaning.',
+        technicalDetail: 'Identifies grease, dust, oil residue, and sludge accumulation zones.',
+        badge: 'Detailed Inspection',
+      },
+      {
+        src: '/images/submarine/sub-3.jpg',
+        label: 'Image 3: Complex Pressure-Hull Duct Access',
+        title: 'Specialized Equipment for Complex Marine Duct Systems',
+        whatIsThis: 'Compact rotary and high-pressure cleaning tools engineered for tight submarine and marine duct bends.',
+        technicalDetail: 'Removes grease, sludge, and hazardous buildup without damaging duct lining.',
+        badge: 'Precision Tools',
+      },
+      {
+        src: '/images/submarine/sub-6.jpg',
+        label: 'Image 4: Closed-Loop Air Quality Restoration',
+        title: 'Better Air Quality & Improved Airflow Efficiency',
+        whatIsThis: 'Restoring clean airflow in sealed marine compartments and industrial environments, reducing fire and safety hazards.',
+        technicalDetail: 'Extends the life of duct systems, blowers, and cooling equipment.',
+        badge: 'Airflow & Safety',
+      },
+      {
+        src: '/images/submarine/sub-8.jpg',
+        label: 'Image 5: Dry-Dock & Turnkey Mobilization',
+        title: 'Expert Technicians for Marine & Industrial Projects',
+        whatIsThis: 'Turnkey mobilization for domestic and international submarine refits and industrial duct cleaning contracts.',
+        technicalDetail: 'Contact +91 8896921318 | sales@shuklaenterprises.in for project scoping.',
+        badge: 'Turnkey Service',
+      },
+    ],
+    processQuestions: [
+      {
+        question: 'What does our Submarine Duct Cleaning process include?',
+        answer: 'Our 4-step process includes: (1) Detailed duct inspection, (2) High-pressure cleaning and advanced equipment deployment, (3) Removal of grease, sludge, dust, oil residue, and hazardous contaminants, and (4) Complete before & after service documentation.',
+        equipment: 'High-Pressure Cleaners, Rotary Duct Brushes & Inspection Cameras',
+        standard: 'Quality, Safety & Complete Before/After Documentation',
+      },
+      {
+        question: 'What are the key benefits and how can we book Shukla Enterprises?',
+        answer: 'Key benefits include improved airflow and system efficiency, reduced fire and safety hazards, better air quality in industrial/marine environments, and extended life of duct systems and equipment. Contact Us: +91 8896921318 | Email: sales@shuklaenterprises.in.',
+        equipment: 'Specialized Marine & Industrial Cleaning Fleet',
+        standard: 'Direct Engineering Desk: +91 8896921318',
+      },
+    ],
+  },
 };
 
 // Helper function to get service by slug with smart fallback
