@@ -35,6 +35,9 @@ const SeoCityLandingPage = lazy(() => import('./pages/SeoCityLandingPage'));
 const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
 const InternationalProjectsPage = lazy(() => import('./pages/InternationalProjectsPage'));
+const SubmarineDuctCleaningPage = lazy(() => import('./pages/SubmarineDuctCleaningPage'));
+const CountrySeoLandingPage = lazy(() => import('./pages/CountrySeoLandingPage'));
+import { COUNTRY_SEO_SLUGS } from './data/internationalCountriesData';
 
 const SEO_CITY_SLUGS = [
   'duct-cleaning-delhi',
@@ -129,6 +132,14 @@ const App = () => {
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/terms-and-conditions" element={<TermsPage />} />
         <Route path="/international-projects" element={<InternationalProjectsPage />} />
+        <Route path="/submarine-duct-cleaning" element={<SubmarineDuctCleaningPage />} />
+        {COUNTRY_SEO_SLUGS.map((countrySlug) => (
+          <Route
+            key={countrySlug}
+            path={`/${countrySlug}`}
+            element={<CountrySeoLandingPage slugOverride={countrySlug} />}
+          />
+        ))}
 
         {/* Location-Wise & Service-City SEO Landing Pages */}
         {SEO_CITY_SLUGS.map((seoSlug) => (

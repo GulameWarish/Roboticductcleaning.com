@@ -31,7 +31,10 @@ import SeoCityLandingPage from './pages/SeoCityLandingPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsPage from './pages/TermsPage';
 import InternationalProjectsPage from './pages/InternationalProjectsPage';
+import SubmarineDuctCleaningPage from './pages/SubmarineDuctCleaningPage';
+import CountrySeoLandingPage from './pages/CountrySeoLandingPage';
 import { SEO_CITY_PAGES, SERVICE_CITY_PAGES } from './data/seoCitiesData';
+import { COUNTRY_SEO_SLUGS } from './data/internationalCountriesData';
 
 const SsrLayout = () => (
   <div className="flex flex-col min-h-screen">
@@ -73,6 +76,14 @@ export function render(url) {
                 <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                 <Route path="/terms-and-conditions" element={<TermsPage />} />
                 <Route path="/international-projects" element={<InternationalProjectsPage />} />
+                <Route path="/submarine-duct-cleaning" element={<SubmarineDuctCleaningPage />} />
+                {COUNTRY_SEO_SLUGS.map((countrySlug) => (
+                  <Route
+                    key={countrySlug}
+                    path={`/${countrySlug}`}
+                    element={<CountrySeoLandingPage slugOverride={countrySlug} />}
+                  />
+                ))}
                 {[...Object.keys(SEO_CITY_PAGES), ...Object.keys(SERVICE_CITY_PAGES)].map((seoSlug) => (
                   <Route
                     key={seoSlug}
