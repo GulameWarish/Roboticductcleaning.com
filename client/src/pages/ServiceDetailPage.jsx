@@ -25,7 +25,7 @@ import API, { HAS_REMOTE_API } from '../services/api';
 import { useModal } from '../context/ModalContext';
 import QuickServiceQuoteForm from '../components/common/QuickServiceQuoteForm';
 import { useSettings } from '../context/SettingsContext';
-import SEO from '../components/common/SEO';
+import SEO, { buildBreadcrumbSchema } from '../components/common/SEO';
 import { getServiceBySlug, servicesData } from '../data/servicesData';
 import { PAN_INDIA_LOCATIONS } from '../data/locationsData';
 
@@ -123,15 +123,18 @@ const ServiceDetailPage = () => {
   const questionsList = service.processQuestions && service.processQuestions.length > 0 ? service.processQuestions : [];
 
   const seoTitle =
-    `${service.title} in India | RDC Pvt Ltd`.length <= 60
+    service.seoTitle ||
+    (`${service.title} in India | RDC Pvt Ltd`.length <= 60
       ? `${service.title} in India | RDC Pvt Ltd`
       : `${service.title} | RDC Pvt Ltd`.length <= 60
         ? `${service.title} | RDC Pvt Ltd`
-        : `${service.title} | RDC`;
+        : `${service.title} | RDC`.slice(0, 60));
 
   const rawShort = (service.shortDescription || '').replace(/\s+/g, ' ').trim();
-  const baseShort = rawShort.length > 105 ? rawShort.slice(0, 102).replace(/\s+\S*$/, '') + '...' : rawShort;
-  const seoDescription = `${baseShort} Pan-India service. Call +91 88969 21318.`.slice(0, 155);
+  const cleanCut = rawShort.length > 118 ? rawShort.slice(0, 118).replace(/[,;\s]+\S*$/, '').replace(/[.,;]+$/, '') : rawShort.replace(/\.$/, '');
+  const seoDescription =
+    service.seoDescription ||
+    `${cleanCut}. Pan-India: +91 88969 21318.`.slice(0, 155);
 
   return (
     <>
@@ -139,22 +142,29 @@ const ServiceDetailPage = () => {
         title={seoTitle}
         description={seoDescription}
         canonical={`https://www.roboticductcleaning.com/services/${service.slug}`}
-        schema={{
-          '@context': 'https://schema.org',
-          '@type': 'Service',
-          name: service.title,
-          provider: {
-            '@type': 'Organization',
-            name: 'Robotic Duct Cleaning Private Limited (Shukla Enterprises)',
-            telephone: '+91-8896921318',
-            url: 'https://www.roboticductcleaning.com',
+        schema={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: service.title,
+            provider: {
+              '@type': 'Organization',
+              name: 'Robotic Duct Cleaning Private Limited (Shukla Enterprises)',
+              telephone: '+91-8896921318',
+              url: 'https://www.roboticductcleaning.com',
+            },
+            areaServed: PAN_INDIA_LOCATIONS.map((loc) => ({
+              '@type': 'City',
+              name: loc.name,
+            })),
+            description: service.fullDescription,
           },
-          areaServed: PAN_INDIA_LOCATIONS.map((loc) => ({
-            '@type': 'City',
-            name: loc.name,
-          })),
-          description: service.fullDescription,
-        }}
+          buildBreadcrumbSchema([
+            { name: 'Home', url: 'https://www.roboticductcleaning.com/' },
+            { name: 'Services', url: 'https://www.roboticductcleaning.com/services' },
+            { name: service.title, url: `https://www.roboticductcleaning.com/services/${service.slug}` },
+          ]),
+        ]}
       />
 
       {/* ==================================================

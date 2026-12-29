@@ -80,9 +80,15 @@ const ContactPage = () => {
   return (
     <>
       <SEO
-        title="Contact Robotic Duct Cleaning Pvt Ltd | Free Quote"
-        description="Call +91 88969 21318 for robotic duct inspections, kitchen exhaust degreasing, and Pan-India AMC quotes. Offices in Lucknow, Delhi NCR, and Kochi."
+        title="Online Air Duct Cleaning Quote & Contact | RDC India"
+        description="Get an online air duct cleaning quote or book a site inspection. Call +91 88969 21318. Hubs in Lucknow HQ, New Delhi & Kochi serving Pan-India."
         canonical="https://www.roboticductcleaning.com/contact"
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'ContactPage',
+          name: 'Online Air Duct Cleaning Quote & Contact — Shukla Enterprises',
+          url: 'https://www.roboticductcleaning.com/contact',
+        }}
       />
 
       {/* ==================================================

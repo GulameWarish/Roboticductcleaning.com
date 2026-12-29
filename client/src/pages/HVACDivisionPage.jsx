@@ -16,13 +16,16 @@ import { useModal } from '../context/ModalContext';
 import { useSettings } from '../context/SettingsContext';
 import SEO from '../components/common/SEO';
 import BeforeAfterSlider from '../components/common/BeforeAfterSlider';
+import { servicesData } from '../data/servicesData';
+
+const hvacFallbackServices = Object.values(servicesData).filter((s) => s.division === 'hvac');
 
 const HVACDivisionPage = () => {
   const { openInspectionModal } = useModal();
   const { settings } = useSettings();
   const cleanPhone = (settings.primaryPhone || '+918896921318').replace(/\s+/g, '');
-  const [services, setServices] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [services, setServices] = useState(hvacFallbackServices);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (!HAS_REMOTE_API) {
@@ -47,9 +50,20 @@ const HVACDivisionPage = () => {
   return (
     <>
       <SEO
-        title="Commercial HVAC & Robotic Duct Cleaning Services India"
-        description="Specialist robotic HVAC duct cleaning, hospital OT decontamination, and AHU coil cleaning across India. NADCA certified inspection rovers and HEPA extraction."
+        title="Commercial HVAC & AHU Duct Cleaning India | RDC"
+        description="Commercial HVAC cleaning, AHU/FCU sanitization & robotic duct inspection across India. NADCA-aligned HEPA extraction & video proof: +91 88969 21318."
         canonical="https://www.roboticductcleaning.com/hvac-cleaning"
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Commercial HVAC & Robotic Duct Cleaning Solutions',
+          provider: {
+            '@type': 'Organization',
+            name: 'Shukla Enterprises',
+            url: 'https://www.roboticductcleaning.com',
+          },
+          areaServed: 'India',
+        }}
       />
 
       {/* Hero Banner */}

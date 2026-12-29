@@ -4,12 +4,93 @@ import { Search, Calendar, User, ArrowRight, BookOpen, Clock } from 'lucide-reac
 import API, { HAS_REMOTE_API } from '../services/api';
 import SEO from '../components/common/SEO';
 
+const STATIC_GUIDES = [
+  {
+    _id: 'guide-1',
+    slug: 'what-is-robotic-duct-cleaning',
+    targetUrl: '/services/robotic-duct-cleaning',
+    title: 'What Is Robotic Duct Cleaning & How 4K CCTV Crawlers Work',
+    category: 'Robotic Technology',
+    readTime: '5 min read',
+    createdAt: '2026-12-15',
+    coverImage: '/images/services_v2/robotic_cctv_collage.webp',
+    summary:
+      'Learn how remote-controlled 4WD duct cleaning robots navigate concealed vertical risers and long horizontal trunks with 1,400 RPM rotary brushes and HEPA negative-air containment.',
+    author: { name: 'Shukla Enterprises Engineering Desk' },
+  },
+  {
+    _id: 'guide-2',
+    slug: 'nfpa-96-kitchen-exhaust-fire-safety',
+    targetUrl: '/services/commercial-kitchen-exhaust-cleaning',
+    title: 'NFPA 96 Kitchen Exhaust Cleaning & Bare-Metal Grease Safety',
+    category: 'Kitchen Fire Safety',
+    readTime: '6 min read',
+    createdAt: '2026-12-12',
+    coverImage: '/images/services_v2/kitchen_hood_clean_1.webp',
+    summary:
+      'Why hotel, restaurant, and cloud-kitchen exhaust hoods require periodic bare-metal degreasing across baffle filters, plenums, vertical ducts, and rooftop blowers.',
+    author: { name: 'Fire Safety & Kitchen Division' },
+  },
+  {
+    _id: 'guide-3',
+    slug: 'ahu-fcu-cleaning-indoor-air-quality',
+    targetUrl: '/services/ahu-cleaning',
+    title: 'AHU & FCU Duct Cleaning: Improving Airflow CFM & Energy Efficiency',
+    category: 'Robotic Technology',
+    readTime: '5 min read',
+    createdAt: '2026-12-10',
+    coverImage: '/images/services_v2/hvac_rooftop_ahu_blowers.webp',
+    summary:
+      'Biofilm on AHU cooling coils and dust on blower impellers spike chiller power bills. Discover non-corrosive coil descaling, drain pan sanitization, and FCU cleaning protocols.',
+    author: { name: 'HVAC Hygiene Team' },
+  },
+  {
+    _id: 'guide-4',
+    slug: 'hospital-hvac-duct-decontamination-nabh',
+    targetUrl: '/services/hospital-duct-cleaning',
+    title: 'Hospital HVAC & OT Duct Decontamination for NABH Compliance',
+    category: 'Healthcare HVAC',
+    readTime: '6 min read',
+    createdAt: '2026-12-08',
+    coverImage: '/images/services_v2/hospital_sterile_wipe.webp',
+    summary:
+      'How HEPA H14 containment, UVC/ozone sanitization, and zero-downtime night-shift execution protect ICUs, operation theaters, and sterile hospital corridors.',
+    author: { name: 'Healthcare IAQ Specialists' },
+  },
+  {
+    _id: 'guide-5',
+    slug: 'industrial-combustible-dust-duct-cleaning',
+    targetUrl: '/services/industrial-duct-cleaning',
+    title: 'Industrial Duct Cleaning & NFPA 652 Combustible Dust Control',
+    category: 'Robotic Technology',
+    readTime: '5 min read',
+    createdAt: '2026-12-05',
+    coverImage: '/images/services_v2/hvac_ahu_hall_clean.webp',
+    summary:
+      'Explosion-safe ATEX HEPA extraction and grounded pneumatic brushing for factory dust collectors, textile lint ducts, and manufacturing process exhausts.',
+    author: { name: 'Industrial Remediation Desk' },
+  },
+  {
+    _id: 'guide-6',
+    slug: 'five-step-duct-cleaning-process-india',
+    targetUrl: '/process',
+    title: '5-Step Robotic & Manual Duct Cleaning SOP with Video Verification',
+    category: 'Healthcare HVAC',
+    readTime: '4 min read',
+    createdAt: '2026-12-01',
+    coverImage: '/images/services_v2/iaq_co2_meter.webp',
+    summary:
+      'From pre-cleaning 4K CCTV survey and negative-air zoning to rotary agitation, sanitization, and final before-and-after video handover.',
+    author: { name: 'Shukla Enterprises QA Team' },
+  },
+];
+
 const BlogsPage = () => {
-  const [blogs, setBlogs] = useState([]);
-  const [filteredBlogs, setFilteredBlogs] = useState([]);
+  const [blogs, setBlogs] = useState(STATIC_GUIDES);
+  const [filteredBlogs, setFilteredBlogs] = useState(STATIC_GUIDES);
   const [activeCategory, setActiveCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (!HAS_REMOTE_API) {
@@ -148,7 +229,7 @@ const BlogsPage = () => {
                     </div>
 
                     <h2 className="font-heading font-bold text-navy-950 text-base mb-2 group-hover:text-safety-600 transition line-clamp-2">
-                      <Link to={`/blog/${b.slug}`}>{b.title}</Link>
+                      <Link to={b.targetUrl || `/blog/${b.slug}`}>{b.title}</Link>
                     </h2>
 
                     <p className="text-slate-600 text-xs leading-relaxed line-clamp-3">
@@ -161,7 +242,7 @@ const BlogsPage = () => {
                       By {b.author?.name || 'Technical Team'}
                     </span>
                     <Link
-                      to={`/blog/${b.slug}`}
+                      to={b.targetUrl || `/blog/${b.slug}`}
                       className="text-xs font-bold text-navy-900 group-hover:text-safety-600 flex items-center gap-1 transition"
                     >
                       Read Full Article <ArrowRight className="w-3.5 h-3.5" />

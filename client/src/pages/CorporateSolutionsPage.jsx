@@ -53,9 +53,20 @@ const CorporateSolutionsPage = () => {
   return (
     <>
       <SEO
-        title="Corporate Duct Cleaning & AMC Contracts | RDC Pvt Ltd"
-        description="Standardized annual maintenance contracts (AMC) for hotel chains, hospital networks, cloud kitchens, and facility management across India."
+        title="Enterprise Air Duct Cleaning & AMC India | RDC"
+        description="Enterprise air duct cleaning & Pan-India AMCs for hotel chains, hospital networks & IT parks. Standardized SLAs & night-shift service. +91 88969 21318."
         canonical="https://www.roboticductcleaning.com/corporate-solutions"
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Enterprise Air Duct Cleaning & Corporate AMC Solutions',
+          provider: {
+            '@type': 'Organization',
+            name: 'Shukla Enterprises',
+            url: 'https://www.roboticductcleaning.com',
+          },
+          areaServed: 'India',
+        }}
       />
 
       {/* Header */}

@@ -20,7 +20,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Delhi | AC, HVAC, Manual & Robotic Duct Cleaning Services',
     seoDescription:
-      'Certified AC, HVAC, manual brush-and-vacuum, and robotic duct cleaning in Delhi & New Delhi. Serving hospitals, offices, hotels, and central AC homes. Call +91 88969 21318.',
+      'Certified AC, HVAC, manual brush-and-vacuum & robotic duct cleaning in Delhi & New Delhi for hospitals, offices, hotels & central AC homes. +91 88969 21318.',
     localIntro:
       'Delhi experiences extreme PM2.5 pollution, seasonal construction dust, and summer cooling loads that rapidly clog central AC and HVAC ductwork. From Connaught Place corporate towers and Lutyens bungalows to Paschim Vihar super-specialty hospitals, our New Delhi operations team delivers both mechanical brush-and-vacuum duct cleaning and 4K robotic CCTV duct cleaning.',
     climateChallenge:
@@ -82,7 +82,7 @@ export const SEO_CITY_PAGES = {
     seoDescription:
       'Professional commercial, office, and AC duct cleaning in Noida & Greater Noida. Mechanical vacuum scrubbing and robotic CCTV inspection for IT parks and malls.',
     localIntro:
-      'Noida and Greater Noida house dense IT/ITES campuses along Sector 62, Sector 18, and the Noida-Greater Noida Expressway. Continuous 24x7 HVAC recirculation in sealed glass-facade towers leads to Sick Building Syndrome and high chiller power bills without periodic brush-and-vacuum or robotic duct cleaning.',
+      'Noida and Greater Noida house dense IT/ITES campuses along Sector 62, Sector 18, Knowledge Park, and the Noida-Greater Noida Expressway. Continuous 24x7 HVAC recirculation in sealed glass-facade towers leads to Sick Building Syndrome and high chiller power bills without periodic brush-and-vacuum or robotic duct cleaning.',
     climateChallenge:
       'Ongoing expressway construction dust and high-occupancy IT shifts overload AHU pre-filters and coat VAV terminal boxes.',
     industrialZones: [
@@ -302,7 +302,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Mumbai | Kitchen Exhaust, Industrial & HVAC Duct Cleaning',
     seoDescription:
-      'Expert kitchen exhaust degreasing, commercial HVAC, and industrial duct cleaning across Mumbai, Navi Mumbai, and Thane. Manual & robotic cleaning with zero downtime.',
+      'Kitchen exhaust degreasing, commercial HVAC & industrial duct cleaning across Mumbai, Navi Mumbai & Thane. Manual & robotic cleaning with zero downtime.',
     localIntro:
       'Mumbai’s coastal humidity combined with dense commercial kitchens in Lower Parel, BKC corporate towers, and MIDC industrial zones creates severe mold, condensation biofilm, and grease fire risks inside ductwork.',
     climateChallenge:
@@ -354,7 +354,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Pune | IT Parks, Automotive Plants & Kitchen Exhausts',
     seoDescription:
-      'Certified industrial, IT campus HVAC, and restaurant kitchen duct cleaning in Pune, Hinjawadi, Chakan, and Pimpri-Chinchwad. Mechanical & robotic cleaning.',
+      'Industrial, IT campus HVAC & restaurant kitchen duct cleaning in Pune, Hinjawadi, Chakan & Pimpri-Chinchwad. Mechanical & robotic cleaning with video proof.',
     localIntro:
       'Pune’s dual economy of IT campuses in Hinjawadi/Magarpatta and heavy automotive plants in Chakan/Pimpri-Chinchwad requires both precision HVAC indoor air quality maintenance and heavy industrial dust/oil-mist extraction.',
     climateChallenge:
@@ -442,7 +442,7 @@ export const SEO_CITY_PAGES = {
     seoDescription:
       'Top-rated HVAC, IT campus, hospital, and kitchen exhaust duct cleaning in Bengaluru. Serving Whitefield, Electronic City, Outer Ring Road, and Peenya.',
     localIntro:
-      'Bengaluru’s sprawling IT campuses in Whitefield, Electronic City, and Outer Ring Road, alongside precision aerospace/manufacturing units in Peenya and vibrant Indiranagar/Koramangala dining hubs, rely on clean HVAC and grease-free exhausts.',
+      'For robotic duct cleaning services in Bangalore, Shukla Enterprises serves sprawling IT campuses in Whitefield, Electronic City, and Outer Ring Road, precision aerospace/manufacturing units in Peenya, and vibrant Indiranagar/Koramangala dining hubs with clean HVAC and grease-free exhausts.',
     climateChallenge:
       'Urban construction dust, tree pollen, and mild dampness foster allergen and mold buildup inside AHU plenums and VRF ducts.',
     industrialZones: [
@@ -783,7 +783,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Bhopal | HVAC, Mandideep Industrial & Hospital Ducts',
     seoDescription:
-      'Certified HVAC, AC, and industrial duct cleaning in Bhopal & Mandideep. Serving MP Nagar offices, Badwai IT Park, AIIMS Bhopal, hotels, and central AC homes.',
+      'Certified HVAC, AC & industrial duct cleaning in Bhopal & Mandideep. Serving MP Nagar offices, Badwai IT Park, AIIMS Bhopal, hotels & central AC homes.',
     localIntro:
       'Bhopal combines government secretariats, AIIMS & multi-specialty hospitals, Badwai IT Park, and heavy engineering/pharma plants in Mandideep & Govindpura. Our Central India mobile team provides both mechanical rotary-brush HEPA duct cleaning and 4K robotic CCTV inspection.',
     climateChallenge:
@@ -945,7 +945,7 @@ export const SERVICE_CITY_PAGES = {
     primaryKeyword: 'HVAC Duct Cleaning in Delhi',
     seoTitle: 'HVAC Duct Cleaning in Delhi | Commercial & Building AHU Duct Maintenance',
     seoDescription:
-      'NADCA-compliant commercial HVAC duct cleaning and AHU maintenance in Delhi NCR. Manual brush-vacuum & robotic cleaning for offices, malls, and hospitals.',
+      'NADCA-compliant commercial HVAC duct cleaning & AHU maintenance in Delhi NCR. Manual brush-vacuum & robotic cleaning for offices, malls & hospitals.',
   },
   'commercial-duct-cleaning-noida': {
     slug: 'commercial-duct-cleaning-noida',

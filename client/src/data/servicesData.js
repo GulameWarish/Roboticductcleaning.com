@@ -7,6 +7,8 @@ export const servicesData = {
   'commercial-hvac-duct-cleaning': {
     slug: 'commercial-hvac-duct-cleaning',
     title: 'Commercial HVAC Duct Cleaning',
+    seoTitle: 'Commercial HVAC Cleaning & Duct Services India | RDC',
+    seoDescription: 'Certified commercial HVAC cleaning, AC duct cleaning & rotary HEPA duct sanitization for offices, hospitals & malls across India. Call +91 88969 21318.',
     division: 'hvac',
     category: 'Commercial HVAC & Central Air',
     badge: 'NADCA ACR 2021 & ASHRAE 62.1 Certified',
@@ -105,6 +107,8 @@ export const servicesData = {
   'robotic-duct-cleaning': {
     slug: 'robotic-duct-cleaning',
     title: 'Robotic Duct Cleaning',
+    seoTitle: 'Robotic Duct Cleaning & Duct Robot India | RDC',
+    seoDescription: '4K CCTV duct cleaning robot & remote-controlled HVAC duct inspection across India. Zero-damage cleaning for hospitals, pharma & IT towers. +91 88969 21318.',
     division: 'hvac',
     category: 'Advanced Robotics & CCTV Crawlers',
     badge: '360° Remote Crawler Video Inspection & Agitation',
@@ -301,6 +305,8 @@ export const servicesData = {
   'pipeline-cleaning-services': {
     slug: 'pipeline-cleaning-services',
     title: 'Pipeline Cleaning Services',
+    seoTitle: 'Industrial Pipe & Pipeline Cleaning India | RDC',
+    seoDescription: 'High-pressure hydro-jetting, robotic crawler descaling & industrial pipe cleaning services across India for process lines & drains. Call +91 88969 21318.',
     division: 'hvac',
     category: 'Pipeline & Industrial Systems',
     badge: 'High-Pressure Hydro-Jetting & Mechanical Augers',
@@ -399,6 +405,8 @@ export const servicesData = {
   'chiller-water-cleaning-services': {
     slug: 'chiller-water-cleaning-services',
     title: 'Chiller Water Cleaning Services',
+    seoTitle: 'Chiller Tube Cleaning & Descaling India | RDC',
+    seoDescription: 'Mechanical rotary chiller tube cleaning, condenser loop descaling & cooling tower bio-wash across India. Boost kW/ton efficiency. Call +91 88969 21318.',
     division: 'hvac',
     category: 'Central Chiller Plants & Cooling Towers',
     badge: 'Condenser Tube Descaling & Bio-Wash',
@@ -497,6 +505,8 @@ export const servicesData = {
   'industrial-duct-cleaning': {
     slug: 'industrial-duct-cleaning',
     title: 'Industrial Combustible Dust Cleaning',
+    seoTitle: 'Industrial Duct Cleaning Services India | RDC Pvt Ltd',
+    seoDescription: 'Industrial duct cleaning services & explosion-safe HEPA dust extraction for factories, pharma & manufacturing plants across India. Call +91 88969 21318.',
     division: 'hvac',
     category: 'Industrial Manufacturing & Process Plants',
     badge: 'NFPA 652 / 654 Combustible Dust Compliance',
@@ -1349,6 +1359,8 @@ export const servicesData = {
 
   'ahu-cleaning': {
     title: 'AHU Cleaning',
+    seoTitle: 'AHU & FCU Duct Cleaning Services India | RDC',
+    seoDescription: 'Deep AHU duct cleaning, cooling coil descaling, FCU cleaning & drain pan sanitization for hospitals, pharma & commercial towers in India. +91 88969 21318.',
     slug: 'ahu-cleaning',
     division: 'hvac',
     category: 'HVAC & Cleanroom Air Hygiene',

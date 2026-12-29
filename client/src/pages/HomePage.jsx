@@ -363,9 +363,15 @@ const HomePage = () => {
   return (
     <>
       <SEO
-        title="Robotic & HVAC Duct Cleaning Services India | RDC Pvt Ltd"
-        description="Robotic, HVAC and kitchen exhaust duct cleaning for offices, hospitals and factories across India. Video inspection report with every job. Get a free quote."
+        title="Duct Cleaning & Robotic HVAC Services India | RDC"
+        description="Certified robotic, AC, HVAC & kitchen exhaust duct cleaning across India. 4K video inspection & free online air duct cleaning quote. Call +91 88969 21318."
         canonical="https://www.roboticductcleaning.com/"
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: 'Robotic Duct Cleaning — Shukla Enterprises',
+          url: 'https://www.roboticductcleaning.com/',
+        }}
       />
 
       {/* ==================================================

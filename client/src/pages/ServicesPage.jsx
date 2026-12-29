@@ -111,9 +111,20 @@ const ServicesPage = () => {
   return (
     <>
       <SEO
-        title="Duct Cleaning Services India | HVAC, Kitchen & Robotic"
-        description="Explore robotic HVAC duct cleaning, hospital AHU decontamination, kitchen exhaust degreasing, and industrial stack cleaning services across India."
+        title="Duct Cleaning Services India | Affordable & Certified"
+        description="Affordable air duct cleaning, robotic HVAC cleaning, AHU/FCU sanitization & kitchen exhaust degreasing across India. Free site survey: +91 88969 21318."
         canonical="https://www.roboticductcleaning.com/services"
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Commercial, Industrial & Robotic Duct Cleaning Services India',
+          provider: {
+            '@type': 'Organization',
+            name: 'Shukla Enterprises',
+            url: 'https://www.roboticductcleaning.com',
+          },
+          areaServed: 'India',
+        }}
       />
 
       {/* Header Banner */}

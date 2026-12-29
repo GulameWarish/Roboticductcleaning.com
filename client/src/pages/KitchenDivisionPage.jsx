@@ -16,13 +16,16 @@ import { useModal } from '../context/ModalContext';
 import { useSettings } from '../context/SettingsContext';
 import SEO from '../components/common/SEO';
 import BeforeAfterSlider from '../components/common/BeforeAfterSlider';
+import { servicesData } from '../data/servicesData';
+
+const kitchenFallbackServices = Object.values(servicesData).filter((s) => s.division === 'kitchen');
 
 const KitchenDivisionPage = () => {
   const { openInspectionModal } = useModal();
   const { settings } = useSettings();
   const cleanPhone = (settings.primaryPhone || '+918896921318').replace(/\s+/g, '');
-  const [services, setServices] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [services, setServices] = useState(kitchenFallbackServices);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (!HAS_REMOTE_API) {
@@ -50,6 +53,17 @@ const KitchenDivisionPage = () => {
         title="Commercial Kitchen Exhaust Cleaning India | RDC Pvt Ltd"
         description="NFPA 96-compliant commercial kitchen exhaust cleaning, hood degreasing, grease duct scraping, and rooftop blower maintenance across India."
         canonical="https://www.roboticductcleaning.com/kitchen-exhaust-cleaning"
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Commercial Kitchen Exhaust & Grease Duct Cleaning',
+          provider: {
+            '@type': 'Organization',
+            name: 'Shukla Enterprises',
+            url: 'https://www.roboticductcleaning.com',
+          },
+          areaServed: 'India',
+        }}
       />
 
       {/* Hero Banner */}

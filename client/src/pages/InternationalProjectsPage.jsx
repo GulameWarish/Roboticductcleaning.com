@@ -48,8 +48,8 @@ const InternationalProjectsPage = () => {
   return (
     <>
       <SEO
-        title="International HVAC Duct Cleaning Projects | Shukla"
-        description="Turnkey B2B robotic HVAC duct cleaning, CCTV inspection, and industrial exhaust contracts for UAE, Saudi Arabia, Singapore, and global enterprise facilities."
+        title="International HVAC Duct Cleaning Projects | RDC"
+        description="Turnkey B2B robotic HVAC duct cleaning, CCTV inspection & industrial exhaust contracts for UAE, Saudi Arabia, Singapore & global enterprise facilities."
         canonical="https://www.roboticductcleaning.com/international-projects"
         schema={schema}
       />

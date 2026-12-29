@@ -6,7 +6,7 @@ const TermsPage = () => {
   return (
     <div className="bg-slate-50 min-h-screen py-16">
       <SEO
-        title="Terms & Conditions | Robotic Duct Cleaning Private Limited"
+        title="Terms & Conditions | RDC Pvt Ltd"
         description="Terms and conditions for HVAC, robotic duct cleaning, and kitchen exhaust degreasing services by Robotic Duct Cleaning Private Limited."
         canonical="https://www.roboticductcleaning.com/terms-and-conditions"
         schema={buildBreadcrumbSchema([
