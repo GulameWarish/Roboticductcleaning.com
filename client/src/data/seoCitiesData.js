@@ -1,5 +1,6 @@
 // Unique, non-duplicated location-wise SEO landing page data
 // Covers Normal/Manual/Mechanical Brush & Vacuum Duct Cleaning + Robotic CCTV Duct Cleaning
+import { INDIA_STATE_PAGES } from './indiaStatesData';
 
 export const SEO_CITY_PAGES = {
   'duct-cleaning-delhi': {
@@ -20,7 +21,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Delhi | AC, HVAC, Manual & Robotic Duct Cleaning Services',
     seoDescription:
-      'Certified AC, HVAC, manual brush-and-vacuum & robotic duct cleaning in Delhi & New Delhi for hospitals, offices, hotels & central AC homes. +91 88969 21318.',
+      'Certified AC, HVAC, manual brush-vacuum and robotic duct cleaning in Delhi & New Delhi for hospitals, offices, hotels & central AC homes. +91 88969 21318.',
     localIntro:
       'Delhi experiences extreme PM2.5 pollution, seasonal construction dust, and summer cooling loads that rapidly clog central AC and HVAC ductwork. From Connaught Place corporate towers and Lutyens bungalows to Paschim Vihar super-specialty hospitals, our New Delhi operations team delivers both mechanical brush-and-vacuum duct cleaning and 4K robotic CCTV duct cleaning.',
     climateChallenge:
@@ -302,7 +303,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Mumbai | Kitchen Exhaust, Industrial & HVAC Duct Cleaning',
     seoDescription:
-      'Kitchen exhaust degreasing, commercial HVAC & industrial duct cleaning across Mumbai, Navi Mumbai & Thane. Manual & robotic cleaning with zero downtime.',
+      'Kitchen exhaust degreasing, commercial HVAC and industrial duct cleaning across Mumbai, Navi Mumbai and Thane. Manual & robotic cleaning, zero downtime.',
     localIntro:
       'Mumbai’s coastal humidity combined with dense commercial kitchens in Lower Parel, BKC corporate towers, and MIDC industrial zones creates severe mold, condensation biofilm, and grease fire risks inside ductwork.',
     climateChallenge:
@@ -354,7 +355,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Pune | IT Parks, Automotive Plants & Kitchen Exhausts',
     seoDescription:
-      'Industrial, IT campus HVAC & restaurant kitchen duct cleaning in Pune, Hinjawadi, Chakan & Pimpri-Chinchwad. Mechanical & robotic cleaning with video proof.',
+      'Industrial, IT campus HVAC and restaurant kitchen duct cleaning in Pune, Hinjawadi, Chakan and Pimpri-Chinchwad. Mechanical & robotic with video proof.',
     localIntro:
       'Pune’s dual economy of IT campuses in Hinjawadi/Magarpatta and heavy automotive plants in Chakan/Pimpri-Chinchwad requires both precision HVAC indoor air quality maintenance and heavy industrial dust/oil-mist extraction.',
     climateChallenge:
@@ -783,7 +784,7 @@ export const SEO_CITY_PAGES = {
     ],
     seoTitle: 'Duct Cleaning in Bhopal | HVAC, Mandideep Industrial & Hospital Ducts',
     seoDescription:
-      'Certified HVAC, AC & industrial duct cleaning in Bhopal & Mandideep. Serving MP Nagar offices, Badwai IT Park, AIIMS Bhopal, hotels & central AC homes.',
+      'Certified HVAC, AC and industrial duct cleaning in Bhopal & Mandideep. Serving MP Nagar offices, Badwai IT Park, AIIMS Bhopal, hotels & central AC homes.',
     localIntro:
       'Bhopal combines government secretariats, AIIMS & multi-specialty hospitals, Badwai IT Park, and heavy engineering/pharma plants in Mandideep & Govindpura. Our Central India mobile team provides both mechanical rotary-brush HEPA duct cleaning and 4K robotic CCTV inspection.',
     climateChallenge:
@@ -918,7 +919,7 @@ export const SEO_CITY_PAGES = {
       'Bari Brahmana & Samba Industrial Complexes (Jammu)',
       'Rangreth & Lassipora Industrial Estates (Srinagar / Pulwama)',
       'AIIMS Vijaypur, GMC Jammu & SKIMS Soura Hospital Corridors',
-      'Dal Lake, Residency Road & Gulmarg Luxury Hotels & Resorts',
+      'Anantnag, Baramulla, Dal Lake & Gulmarg Hotels, Hospitals & Resorts',
     ],
     industriesServed: [
       'Luxury Hotels, Resorts & Winter Heating Systems',
@@ -997,6 +998,9 @@ export const SERVICE_CITY_PAGES = {
 export const getSeoCityPageData = (routeSlug) => {
   if (SEO_CITY_PAGES[routeSlug]) {
     return { ...SEO_CITY_PAGES[routeSlug], isServiceCity: false };
+  }
+  if (INDIA_STATE_PAGES[routeSlug]) {
+    return { ...INDIA_STATE_PAGES[routeSlug], isServiceCity: false };
   }
   if (SERVICE_CITY_PAGES[routeSlug]) {
     const svc = SERVICE_CITY_PAGES[routeSlug];

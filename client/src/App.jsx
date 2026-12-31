@@ -38,6 +38,7 @@ const InternationalProjectsPage = lazy(() => import('./pages/InternationalProjec
 const SubmarineDuctCleaningPage = lazy(() => import('./pages/SubmarineDuctCleaningPage'));
 const CountrySeoLandingPage = lazy(() => import('./pages/CountrySeoLandingPage'));
 import { COUNTRY_SEO_SLUGS } from './data/internationalCountriesData';
+import { INDIA_STATE_PAGES } from './data/indiaStatesData';
 
 const SEO_CITY_SLUGS = [
   'duct-cleaning-delhi',
@@ -67,6 +68,7 @@ const SEO_CITY_SLUGS = [
   'ac-duct-cleaning-lucknow',
   'residential-duct-cleaning-delhi',
   'robotic-duct-cleaning-hyderabad',
+  ...Object.keys(INDIA_STATE_PAGES),
 ];
 
 // Minimal Suspense Spinner

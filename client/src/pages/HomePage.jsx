@@ -364,7 +364,7 @@ const HomePage = () => {
     <>
       <SEO
         title="Duct Cleaning & Robotic HVAC Services India | RDC"
-        description="Certified robotic, AC, HVAC & kitchen exhaust duct cleaning across India. 4K video inspection & free online air duct cleaning quote. Call +91 88969 21318."
+        description="Certified robotic, AC, HVAC and kitchen exhaust duct cleaning across India. 4K video inspection and free online air duct cleaning quote: +91 88969 21318."
         canonical="https://www.roboticductcleaning.com/"
         schema={{
           '@context': 'https://schema.org',

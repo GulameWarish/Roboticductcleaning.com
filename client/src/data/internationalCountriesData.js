@@ -395,13 +395,13 @@ const buildCountryEntry = (item, idx) => {
       ? titleCandidate
       : `Submarine & HVAC Ducts ${item.shortName} | RDC`.slice(0, 60);
 
-  const descCandidate = `Turnkey submarine HVAC, marine & commercial duct cleaning for ${item.country} (${item.hubs[0]}). 4K robotic CCTV & HEPA extraction from India.`;
+  const descCandidate = `Turnkey submarine HVAC, marine and commercial duct cleaning for ${item.country} (${item.hubs[0]}). 4K robotic CCTV and HEPA extraction.`;
   const seoDescription =
-    descCandidate.length <= 155
+    descCandidate.length <= 150
       ? descCandidate
-      : `Turnkey submarine HVAC, marine & commercial duct cleaning for ${item.country}. 4K robotic CCTV & HEPA extraction mobilized from India.`.slice(
+      : `Turnkey submarine HVAC, marine and commercial duct cleaning for ${item.country}. 4K robotic CCTV and HEPA extraction from India.`.slice(
           0,
-          155
+          150
         );
 
   const imgA = SUBMARINE_GALLERY[idx % 10];

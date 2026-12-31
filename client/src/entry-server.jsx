@@ -34,6 +34,7 @@ import InternationalProjectsPage from './pages/InternationalProjectsPage';
 import SubmarineDuctCleaningPage from './pages/SubmarineDuctCleaningPage';
 import CountrySeoLandingPage from './pages/CountrySeoLandingPage';
 import { SEO_CITY_PAGES, SERVICE_CITY_PAGES } from './data/seoCitiesData';
+import { INDIA_STATE_PAGES } from './data/indiaStatesData';
 import { COUNTRY_SEO_SLUGS } from './data/internationalCountriesData';
 
 const SsrLayout = () => (
@@ -84,7 +85,7 @@ export function render(url) {
                     element={<CountrySeoLandingPage slugOverride={countrySlug} />}
                   />
                 ))}
-                {[...Object.keys(SEO_CITY_PAGES), ...Object.keys(SERVICE_CITY_PAGES)].map((seoSlug) => (
+                {[...Object.keys(SEO_CITY_PAGES), ...Object.keys(INDIA_STATE_PAGES), ...Object.keys(SERVICE_CITY_PAGES)].map((seoSlug) => (
                   <Route
                     key={seoSlug}
                     path={`/${seoSlug}`}

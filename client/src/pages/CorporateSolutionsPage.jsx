@@ -54,7 +54,7 @@ const CorporateSolutionsPage = () => {
     <>
       <SEO
         title="Enterprise Air Duct Cleaning & AMC India | RDC"
-        description="Enterprise air duct cleaning & Pan-India AMCs for hotel chains, hospital networks & IT parks. Standardized SLAs & night-shift service. +91 88969 21318."
+        description="Enterprise air duct cleaning and Pan-India AMCs for hotel chains, hospital networks and IT parks. Standardized SLAs & night-shift service: +91 88969 21318."
         canonical="https://www.roboticductcleaning.com/corporate-solutions"
         schema={{
           '@context': 'https://schema.org',
