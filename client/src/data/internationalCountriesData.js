@@ -3,52 +3,52 @@
 
 export const SUBMARINE_GALLERY = [
   {
-    src: '/images/submarine/sub-1.jpg',
+    src: '/images/submarine/sub-1.webp',
     title: 'Submarine Surface Transit & Hull Ventilation Inspection',
     alt: 'Submarine vessel at sea for marine HVAC and internal duct cleaning assessment',
   },
   {
-    src: '/images/submarine/sub-2.jpg',
+    src: '/images/submarine/sub-2.webp',
     title: 'Naval Submarine Conning Tower & Air Intake Systems',
     alt: 'Submarine conning tower and sealed air induction ducting at dusk',
   },
   {
-    src: '/images/submarine/sub-3.jpg',
+    src: '/images/submarine/sub-3.webp',
     title: 'Deep-Hull Submarine Bow & Internal Trunking Access',
     alt: 'Submarine hull bow section requiring compact robotic HVAC duct cleaning',
   },
   {
-    src: '/images/submarine/sub-4.jpg',
+    src: '/images/submarine/sub-4.webp',
     title: 'Overhead View of Submarine Pressure Hull & Deck Hatches',
     alt: 'Submarine upper deck and hatch access for confined-space ventilation cleaning',
   },
   {
-    src: '/images/submarine/sub-5.jpg',
+    src: '/images/submarine/sub-5.webp',
     title: 'Cold-Water Submarine Operation & Thermal Condensation Control',
     alt: 'Submarine operating in icy waters where HVAC duct moisture and biofilm control are critical',
   },
   {
-    src: '/images/submarine/sub-6.jpg',
+    src: '/images/submarine/sub-6.webp',
     title: 'Submerged Submarine Closed-Loop Air Recirculation',
     alt: 'Submerged submarine relying on closed-loop HVAC and CO2 scrubber ductwork',
   },
   {
-    src: '/images/submarine/sub-7.jpg',
+    src: '/images/submarine/sub-7.webp',
     title: 'Submarine Sonar & Control Compartment Air Hygiene',
     alt: 'Underwater submarine profile highlighting sealed compartment air conditioning ducts',
   },
   {
-    src: '/images/submarine/sub-8.jpg',
+    src: '/images/submarine/sub-8.webp',
     title: 'Marine Refit & Dockyard Mobilization Readiness',
     alt: 'Submarine surfacing before scheduled dry-dock HVAC and exhaust duct remediation',
   },
   {
-    src: '/images/submarine/sub-9.jpg',
+    src: '/images/submarine/sub-9.webp',
     title: 'Long-Range Submarine Ventilation & Galley Exhaust Care',
     alt: 'Submarine in open ocean requiring grease-free galley exhaust and clean berthing vents',
   },
   {
-    src: '/images/submarine/sub-10.jpg',
+    src: '/images/submarine/sub-10.webp',
     title: 'Undersea Fleet Air Quality & Robotic Duct Inspection',
     alt: 'Submarine hull beneath waves representing sealed-environment HVAC duct sanitization',
   },

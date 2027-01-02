@@ -57,7 +57,7 @@ const ServicesPage = () => {
     'dg-stack-cleaning': '/images/services_v2/chimney_factory_stack_1.webp',
     'cctv-duct-inspection': '/images/services_v2/robotic_cctv_collage.webp',
     'duct-cleaning-amc': '/images/services_v2/hvac_ahu_hall_clean.webp',
-    'submarine-duct-cleaning-services': '/images/submarine/before-after-submarine.jpg',
+    'submarine-duct-cleaning-services': '/images/submarine/before-after-submarine.webp',
   };
 
   useEffect(() => {

@@ -61,7 +61,8 @@ if ($fullName === '' || $mobileNumber === '') {
     exit();
 }
 
-$enquiryId = 'RDC-' . date('Y') . '-' . random_int(1000, 9999);
+$clientEnquiryId = $cleanStr($data['enquiryId'] ?? '', 40);
+$enquiryId = $clientEnquiryId !== '' ? $clientEnquiryId : ('RDC-' . date('Y') . '-' . random_int(1000, 9999));
 
 // Save record to local JSON file with exclusive file lock
 $dataFile = __DIR__ . '/enquiries.json';
@@ -116,9 +117,43 @@ $headers .= "X-Mailer: PHP/" . phpversion();
 
 @mail($to, $subject, $message, $headers, "-f no-reply@roboticductcleaning.com");
 
+$customerAutoReplySent = false;
+if ($email !== '') {
+    $custSubject = "Confirmation: Your Duct Cleaning Quote Request [{$enquiryId}] - Shukla Enterprises";
+    $custBody = "Dear {$fullName},\n\n";
+    $custBody .= "Thank you for contacting Robotic Duct Cleaning (Shukla Enterprises, Est. 1995).\n";
+    $custBody .= "We have received your inspection / quotation request.\n\n";
+    $custBody .= "----------------------------------------\n";
+    $custBody .= "Reference ID   : {$enquiryId}\n";
+    $custBody .= "Service        : {$serviceRequired}\n";
+    $custBody .= "City / Location: " . ($city ?: 'Pan-India') . "\n";
+    $custBody .= "Facility Type  : {$facilityType}\n";
+    $custBody .= "Callback Window: Within 2 Business Hours\n";
+    $custBody .= "----------------------------------------\n\n";
+    $custBody .= "Download our Official Company Profile (PDF) with GSTIN 09BUBPS4962H1Z7,\n";
+    $custBody .= "Lucknow / Delhi / Kochi offices, HVAC, Kitchen & Submarine Divisions:\n";
+    $custBody .= "https://www.roboticductcleaning.com/downloads/company-profile.pdf\n\n";
+    $custBody .= "For urgent 24x7 dispatch or site survey scheduling:\n";
+    $custBody .= "Call / WhatsApp: +91 88969 21318\n";
+    $custBody .= "Email: sales@shuklaenterprises.in\n\n";
+    $custBody .= "Regards,\n";
+    $custBody .= "Engineering & Operations Desk\n";
+    $custBody .= "Shukla Enterprises | Robotic Duct Cleaning Pvt. Ltd.\n";
+    $custBody .= "GSTIN: 09BUBPS4962H1Z7 | https://www.roboticductcleaning.com\n";
+
+    $custHeaders = "MIME-Version: 1.0\r\n";
+    $custHeaders .= "Content-Type: text/plain; charset=UTF-8\r\n";
+    $custHeaders .= "From: Shukla Enterprises <no-reply@roboticductcleaning.com>\r\n";
+    $custHeaders .= "Reply-To: sales@shuklaenterprises.in\r\n";
+    $custHeaders .= "X-Mailer: PHP/" . phpversion();
+
+    $customerAutoReplySent = (bool) @mail($email, $custSubject, $custBody, $custHeaders, "-f no-reply@roboticductcleaning.com");
+}
+
 echo json_encode([
     'success' => true,
-    'message' => 'Your enquiry has been received and dispatched via email and WhatsApp.',
+    'message' => 'Your enquiry has been received and dispatched via email and Supabase.',
     'enquiryId' => $enquiryId,
+    'customerAutoReplySent' => $customerAutoReplySent,
 ]);
 ?>

@@ -36,6 +36,7 @@ import EmergencyResponseBanner from '../components/enterprise/EmergencyResponseB
 import RoboticCrawlerSimulator from '../components/enterprise/RoboticCrawlerSimulator';
 import VideoProofSection from '../components/enterprise/VideoProofSection';
 import { REAL_PROJECTS } from '../data/projectsData';
+import { printProjectReport } from '../utils/generateProjectReport';
 
 const RoboticCrawler3DViewer = lazy(() => import('../components/common/RoboticCrawler3DViewer'));
 const AddProjectModal = lazy(() => import('../components/common/AddProjectModal'));
@@ -973,6 +974,13 @@ const HomePage = () => {
                       <span>Request Inspection</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </a>
+                    <button
+                      type="button"
+                      onClick={() => printProjectReport(displayProjects[activeProjectTab])}
+                      className="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-xl transition shadow-xs cursor-pointer"
+                    >
+                      <span>Sample Audit Report</span>
+                    </button>
                   </div>
                 </div>
               </div>

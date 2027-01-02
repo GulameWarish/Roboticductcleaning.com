@@ -10,10 +10,19 @@ export const trackEvent = (eventName, params = {}) => {
   }
 };
 
+export const trackPageView = (pagePath) => {
+  if (typeof window === 'undefined') return;
+  if (typeof window.gtag === 'function' && GA4_ID) {
+    window.gtag('config', GA4_ID, { page_path: pagePath });
+  } else {
+    trackEvent('page_view', { page_path: pagePath });
+  }
+};
+
 export const initAnalytics = () => {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
 
-  // Global click tracking for Call & WhatsApp conversion buttons
+  // Global click tracking for Call, WhatsApp & Company Profile PDF conversion buttons
   document.addEventListener(
     'click',
     (e) => {
@@ -24,6 +33,8 @@ export const initAnalytics = () => {
         trackEvent('phone_click', { link_url: href, page_path: window.location.pathname });
       } else if (href.includes('wa.me') || href.includes('whatsapp.com')) {
         trackEvent('whatsapp_click', { link_url: href, page_path: window.location.pathname });
+      } else if (href.includes('company-profile.pdf')) {
+        trackEvent('company_profile_download', { link_url: href, page_path: window.location.pathname });
       }
     },
     { passive: true }

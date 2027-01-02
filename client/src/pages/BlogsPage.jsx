@@ -411,7 +411,7 @@ const BlogsPage = () => {
                     </div>
 
                     <h2 className="font-heading font-bold text-navy-950 text-base mb-2 group-hover:text-safety-600 transition line-clamp-2">
-                      <Link to={b.targetUrl || `/blog/${b.slug}`}>{b.title}</Link>
+                      <Link to={`/blog/${b.slug}`}>{b.title}</Link>
                     </h2>
 
                     <p className="text-slate-600 text-xs leading-relaxed line-clamp-3">
@@ -424,7 +424,7 @@ const BlogsPage = () => {
                       By {b.author?.name || 'Technical Team'}
                     </span>
                     <Link
-                      to={b.targetUrl || `/blog/${b.slug}`}
+                      to={`/blog/${b.slug}`}
                       className="text-xs font-bold text-navy-900 group-hover:text-safety-600 flex items-center gap-1 transition"
                     >
                       Read Full Article <ArrowRight className="w-3.5 h-3.5" />

@@ -92,7 +92,7 @@ const SubmarineDuctCleaningPage = () => {
           <div className="lg:col-span-5">
             <div className="rounded-2xl overflow-hidden border border-navy-700 shadow-2xl">
               <img
-                src="/images/submarine/sub-1.jpg"
+                src="/images/submarine/sub-1.webp"
                 alt="Submarine HVAC and internal ventilation duct cleaning division"
                 width="640"
                 height="360"

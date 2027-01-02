@@ -21,6 +21,13 @@ const CompanyProfileModal = () => {
             </span>
           </div>
           <div className="flex items-center gap-3">
+            <a
+              href="/downloads/company-profile.pdf"
+              download="Shukla-Enterprises-Company-Profile.pdf"
+              className="bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold px-3.5 py-1.5 rounded flex items-center gap-1.5 transition"
+            >
+              Download PDF
+            </a>
             <button
               onClick={() => window.print()}
               className="bg-navy-800 hover:bg-navy-700 text-slate-200 text-xs font-semibold px-3 py-1.5 rounded flex items-center gap-1.5 border border-navy-700 transition"

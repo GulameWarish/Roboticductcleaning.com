@@ -11,25 +11,32 @@ import {
   Share2,
 } from 'lucide-react';
 import API, { HAS_REMOTE_API } from '../services/api';
+import { BLOG_ARTICLES_MAP } from '../data/blogArticlesData';
 import { useModal } from '../context/ModalContext';
 import SEO from '../components/common/SEO';
 
 const BlogDetailPage = () => {
   const { slug } = useParams();
   const { openInspectionModal } = useModal();
-  const [blog, setBlog] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const staticBlog = BLOG_ARTICLES_MAP[slug] || null;
+  const [blog, setBlog] = useState(staticBlog);
+  const [loading, setLoading] = useState(!staticBlog && HAS_REMOTE_API);
 
   useEffect(() => {
-    if (!HAS_REMOTE_API) {
+    const localMatch = BLOG_ARTICLES_MAP[slug] || null;
+    if (localMatch) {
+      setBlog(localMatch);
       setLoading(false);
+    }
+    if (!HAS_REMOTE_API) {
+      if (!localMatch) setLoading(false);
       return;
     }
     const fetchBlog = async () => {
-      setLoading(true);
+      if (!localMatch) setLoading(true);
       try {
         const res = await API.get(`/blogs/${slug}`);
-        if (res.data?.success) {
+        if (res.data?.success && res.data.blog) {
           setBlog(res.data.blog);
         }
       } catch (err) {
@@ -72,20 +79,27 @@ const BlogDetailPage = () => {
         canonical={`https://www.roboticductcleaning.com/blog/${blog.slug}`}
         schema={{
           '@context': 'https://schema.org',
-          '@type': 'BlogPosting',
+          '@type': 'Article',
           headline: blog.title,
-          image: blog.coverImage,
+          image: blog.coverImage?.startsWith('http')
+            ? blog.coverImage
+            : `https://www.roboticductcleaning.com${blog.coverImage}`,
           author: {
-            '@type': 'Person',
-            name: blog.author?.name || 'Technical Team',
+            '@type': 'Organization',
+            name: blog.author?.name || 'Shukla Enterprises Engineering Desk',
           },
           publisher: {
             '@type': 'Organization',
-            name: 'Robotic Duct Cleaning',
-            logo: 'https://www.roboticductcleaning.com/favicon.svg',
+            name: 'Robotic Duct Cleaning (Shukla Enterprises)',
+            logo: {
+              '@type': 'ImageObject',
+              url: 'https://www.roboticductcleaning.com/favicon.svg',
+            },
           },
           datePublished: blog.createdAt,
-          description: blog.summary,
+          dateModified: blog.createdAt,
+          mainEntityOfPage: `https://www.roboticductcleaning.com/blog/${blog.slug}`,
+          description: blog.seoDescription || blog.summary,
         }}
       />
 
@@ -181,12 +195,21 @@ const BlogDetailPage = () => {
                 Ensure regulatory compliance and zero fire hazard with certified robotic video proof.
               </p>
             </div>
-            <button
-              onClick={() => openInspectionModal()}
-              className="bg-safety-500 hover:bg-safety-600 text-white font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-lg shrink-0 transition"
-            >
-              Request Free Audit
-            </button>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <a
+                href="/downloads/company-profile.pdf"
+                download="Shukla-Enterprises-Company-Profile.pdf"
+                className="bg-slate-800 hover:bg-slate-700 text-white border border-slate-600 font-bold text-xs uppercase tracking-wider px-5 py-3.5 rounded-xl transition"
+              >
+                Company Profile (PDF)
+              </a>
+              <button
+                onClick={() => openInspectionModal()}
+                className="bg-safety-500 hover:bg-safety-600 text-white font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-lg transition cursor-pointer"
+              >
+                Request Free Audit
+              </button>
+            </div>
           </div>
         </div>
       </section>

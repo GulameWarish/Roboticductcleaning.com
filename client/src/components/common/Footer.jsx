@@ -48,6 +48,15 @@ const Footer = () => {
                 +91 88969 21318
               </a>
             </div>
+            <div className="pt-2">
+              <a
+                href="/downloads/company-profile.pdf"
+                download="Shukla-Enterprises-Company-Profile.pdf"
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-900 hover:bg-rose-600 text-white font-bold text-[11px] uppercase tracking-wider transition"
+              >
+                Download Company Profile (PDF)
+              </a>
+            </div>
           </div>
 
           {/* Col 2: Registered Office (Lucknow) */}
@@ -171,6 +180,51 @@ const Footer = () => {
               </svg>
               <span>Twitter / X</span>
             </a>
+          </div>
+        </div>
+
+        {/* Quick Navigation: Divisions, Top Cities & Technical Guides */}
+        <div className="py-6 border-b border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 className="font-heading font-bold text-slate-900 text-xs uppercase tracking-wider mb-2.5">
+              Core &amp; Special Divisions
+            </h4>
+            <div className="flex flex-wrap gap-x-4 gap-y-1.5">
+              <Link to="/services" className="hover:text-rose-600 font-medium">All Services</Link>
+              <Link to="/services/robotic-duct-cleaning" className="hover:text-rose-600 font-medium">Robotic Cleaning</Link>
+              <Link to="/hvac-cleaning" className="hover:text-rose-600 font-medium">HVAC Division</Link>
+              <Link to="/kitchen-exhaust-cleaning" className="hover:text-rose-600 font-medium">Kitchen Exhaust</Link>
+              <Link to="/submarine-duct-cleaning" className="text-slate-900 font-bold hover:text-rose-600">Submarine Division</Link>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-heading font-bold text-slate-900 text-xs uppercase tracking-wider mb-2.5">
+              Top Indian Service Hubs
+            </h4>
+            <div className="flex flex-wrap gap-x-3.5 gap-y-1.5">
+              <Link to="/duct-cleaning-delhi" className="hover:text-rose-600">Delhi</Link>
+              <Link to="/duct-cleaning-noida" className="hover:text-rose-600">Noida</Link>
+              <Link to="/duct-cleaning-gurgaon" className="hover:text-rose-600">Gurugram</Link>
+              <Link to="/duct-cleaning-mumbai" className="hover:text-rose-600">Mumbai</Link>
+              <Link to="/duct-cleaning-bangalore" className="hover:text-rose-600">Bengaluru</Link>
+              <Link to="/duct-cleaning-hyderabad" className="hover:text-rose-600">Hyderabad</Link>
+              <Link to="/duct-cleaning-lucknow" className="hover:text-rose-600">Lucknow</Link>
+              <Link to="/duct-cleaning-kochi" className="hover:text-rose-600">Kochi</Link>
+              <Link to="/duct-cleaning-kolkata" className="hover:text-rose-600">Kolkata</Link>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-heading font-bold text-slate-900 text-xs uppercase tracking-wider mb-2.5">
+              Resources &amp; Verification
+            </h4>
+            <div className="flex flex-wrap gap-x-4 gap-y-1.5">
+              <Link to="/blog" className="hover:text-rose-600 font-medium">Technical Blog</Link>
+              <Link to="/projects" className="hover:text-rose-600 font-medium">Case Studies</Link>
+              <Link to="/corporate-solutions" className="hover:text-rose-600 font-medium">Corporate AMC</Link>
+              <Link to="/locations" className="hover:text-rose-600 font-medium">All Locations</Link>
+            </div>
           </div>
         </div>
 

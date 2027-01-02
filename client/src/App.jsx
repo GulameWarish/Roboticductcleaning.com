@@ -1,5 +1,6 @@
-import React, { lazy, Suspense } from 'react';
-import { Routes, Route, Outlet } from 'react-router-dom';
+import React, { lazy, Suspense, useEffect } from 'react';
+import { Routes, Route, Outlet, useLocation } from 'react-router-dom';
+import { trackPageView } from './utils/analytics';
 
 // Public Common Components
 import Header from './components/common/Header';
@@ -81,6 +82,12 @@ const PageLoader = () => (
 // Layout wrapper for Public Pages
 const PublicLayout = () => {
   const { isInspectionOpen, isBrochureOpen } = useModal();
+  const location = useLocation();
+
+  useEffect(() => {
+    trackPageView(location.pathname);
+  }, [location.pathname]);
+
   return (
     <div className="flex flex-col min-h-screen">
       <Header />

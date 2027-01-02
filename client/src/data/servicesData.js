@@ -1572,7 +1572,7 @@ export const servicesData = {
     division: 'industrial',
     category: 'Marine & Submarine Ventilation Hygiene',
     badge: 'Marine & Industrial Precision Cleaning',
-    heroImage: '/images/submarine/before-after-submarine.jpg',
+    heroImage: '/images/submarine/before-after-submarine.webp',
     shortDescription:
       'High-precision Submarine Duct Cleaning Services using specialized tools and expert technicians to remove grease, dust, sludge, and hazardous buildup from complex marine & industrial duct systems.',
     fullDescription:
@@ -1597,7 +1597,7 @@ export const servicesData = {
     ],
     gallery: [
       {
-        src: '/images/submarine/before-after-submarine.jpg',
+        src: '/images/submarine/before-after-submarine.webp',
         label: 'Image 1: Before & After Submarine Cleaning',
         title: 'Before & After Submarine & Marine Cleaning Comparison',
         whatIsThis: 'Before Cleaning: heavy buildup, residue, and contaminants restricting performance. After Cleaning: deep restoration improving system efficiency and operational safety.',
@@ -1605,7 +1605,7 @@ export const servicesData = {
         badge: 'Before & After',
       },
       {
-        src: '/images/submarine/sub-1.jpg',
+        src: '/images/submarine/sub-1.webp',
         label: 'Image 2: Marine & Submarine Ventilation Assessment',
         title: 'Pre-Cleaning Submarine Hull & Air Intake Inspection',
         whatIsThis: 'Detailed inspection of marine & submarine ventilation induction trunks and confined duct runs prior to cleaning.',
@@ -1613,7 +1613,7 @@ export const servicesData = {
         badge: 'Detailed Inspection',
       },
       {
-        src: '/images/submarine/sub-3.jpg',
+        src: '/images/submarine/sub-3.webp',
         label: 'Image 3: Complex Pressure-Hull Duct Access',
         title: 'Specialized Equipment for Complex Marine Duct Systems',
         whatIsThis: 'Compact rotary and high-pressure cleaning tools engineered for tight submarine and marine duct bends.',
@@ -1621,7 +1621,7 @@ export const servicesData = {
         badge: 'Precision Tools',
       },
       {
-        src: '/images/submarine/sub-6.jpg',
+        src: '/images/submarine/sub-6.webp',
         label: 'Image 4: Closed-Loop Air Quality Restoration',
         title: 'Better Air Quality & Improved Airflow Efficiency',
         whatIsThis: 'Restoring clean airflow in sealed marine compartments and industrial environments, reducing fire and safety hazards.',
@@ -1629,7 +1629,7 @@ export const servicesData = {
         badge: 'Airflow & Safety',
       },
       {
-        src: '/images/submarine/sub-8.jpg',
+        src: '/images/submarine/sub-8.webp',
         label: 'Image 5: Dry-Dock & Turnkey Mobilization',
         title: 'Expert Technicians for Marine & Industrial Projects',
         whatIsThis: 'Turnkey mobilization for domestic and international submarine refits and industrial duct cleaning contracts.',

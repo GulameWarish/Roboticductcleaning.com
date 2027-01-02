@@ -135,7 +135,12 @@ const InspectionModal = () => {
                 Inspection Request Submitted!
               </h4>
               <p className="text-slate-600 text-sm max-w-md mx-auto">
-                Thank you for reaching out. Your request has been saved and assigned to our senior operations engineering team.
+                Thank you for reaching out. Your request has been saved and assigned to our senior operations engineering team (expected callback within <strong>2 business hours</strong>).
+                {successData.email ? (
+                  <span className="block mt-1 text-emerald-700 font-semibold">
+                    A confirmation email with your Reference ID has been sent to {successData.email}.
+                  </span>
+                ) : null}
               </p>
               <div className="inline-block bg-slate-50 border border-slate-200 px-6 py-3 rounded-2xl text-left shadow-xs">
                 <div className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Your Enquiry Reference ID:</div>
@@ -143,7 +148,15 @@ const InspectionModal = () => {
                   {successData.enquiryId}
                 </div>
               </div>
-              <div className="pt-2 flex items-center justify-center">
+              <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a
+                  href="/downloads/company-profile.pdf"
+                  download="Shukla-Enterprises-Company-Profile.pdf"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-xl transition"
+                >
+                  <FileText className="w-4 h-4 text-rose-600" />
+                  <span>Download Company Profile (PDF)</span>
+                </a>
                 <button
                   onClick={handleResetAndClose}
                   className="w-full sm:w-auto bg-slate-900 hover:bg-rose-600 text-white text-xs font-bold uppercase tracking-wider px-8 py-3.5 rounded-xl transition cursor-pointer shadow-md"

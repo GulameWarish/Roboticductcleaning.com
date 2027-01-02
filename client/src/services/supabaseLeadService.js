@@ -111,10 +111,15 @@ export const submitLeadEverywhere = async (payload) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(normalizedPayload),
     });
-    return res.ok;
+    if (!res.ok) return { ok: false, customerAutoReplySent: false };
+    const data = await res.json().catch(() => null);
+    return {
+      ok: Boolean(data?.success ?? true),
+      customerAutoReplySent: Boolean(data?.customerAutoReplySent),
+    };
   };
 
-  const [supabaseResult, emailResult] = await Promise.allSettled([
+  const [supabaseResult, emailResult, phpResult] = await Promise.allSettled([
     dispatchSupabase(),
     dispatchWeb3FormsEmail(),
     dispatchPhpArchive(),
@@ -122,6 +127,9 @@ export const submitLeadEverywhere = async (payload) => {
 
   const supabaseOk = supabaseResult.status === 'fulfilled' && Boolean(supabaseResult.value);
   const emailOk = emailResult.status === 'fulfilled' && Boolean(emailResult.value);
+  const phpOk = phpResult.status === 'fulfilled' && Boolean(phpResult.value?.ok);
+  const customerAutoReplySent =
+    phpResult.status === 'fulfilled' && Boolean(phpResult.value?.customerAutoReplySent);
 
   if (!supabaseOk && supabaseResult.status === 'rejected') {
     console.error('Supabase lead submit error:', supabaseResult.reason);
@@ -131,10 +139,17 @@ export const submitLeadEverywhere = async (payload) => {
   }
 
   trackEvent('lead_form_submit', {
+    enquiry_id: normalizedPayload.enquiryId,
     service_required: normalizedPayload.serviceRequired,
     city: normalizedPayload.city,
     source: normalizedPayload.source,
   });
 
-  return { success: supabaseOk || emailOk, supabaseOk, emailOk };
+  return {
+    success: supabaseOk || emailOk || phpOk,
+    supabaseOk,
+    emailOk: emailOk || phpOk,
+    customerAutoReplySent,
+    enquiryId: normalizedPayload.enquiryId,
+  };
 };
