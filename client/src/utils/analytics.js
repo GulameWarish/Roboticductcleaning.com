@@ -1,4 +1,4 @@
-const GA4_ID = import.meta.env.VITE_GA4_MEASUREMENT_ID || '';
+const GA4_ID = import.meta.env.VITE_GA4_MEASUREMENT_ID || 'G-RMT4PBXGRS';
 
 export const trackEvent = (eventName, params = {}) => {
   if (typeof window === 'undefined') return;
